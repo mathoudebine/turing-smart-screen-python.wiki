@@ -22,11 +22,11 @@ The mention "Turing Smart Screen" is visible.
 ## Version B
 This is the new Turing Smart Screen version.  
 This version does not use the same command set as the first version, there is also a new vendor app for Windows.  
-This product offers a backplate with screws covering the rear side electronics.  
 There is also 2 USB-C ports but they are located on different sides of the product.  
-<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/pics/VersionFlagship.jpg" width="500"/>
 
 ## Version "flagship"
 Version "flagship" is the same hardware as the version B.
+This product offers a backplate with screws covering the rear side electronics.  
 The backplate is lit by RGB LEDs that can be color-controlled.
 Command set for the "flagship" version are the same as version B.
+<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/pics/VersionFlagship.jpg" width="500"/>
