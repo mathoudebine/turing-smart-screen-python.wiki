@@ -12,5 +12,10 @@ The app is different for each [[hardware revision|Hardware-revisions]]
 [Latest version - english and chinese](http://xf.allinking.com/XFZX/XFZX.zip?spm=a2g0o.detail.1000023.15.5dcc3979cpTA2l&file=XFZX.zip)  
 Check this link regularly for new versions  
 
+If the program starts in Chinese language, here is how to change the language:
+![](https://ae01.alicdn.com/kf/S0a28b01ce8184764bb6831026b0bee6dd.jpg)  
+![](https://ae01.alicdn.com/kf/S943ffdd3f45246278bbc01ec6969f0086.jpg)  
+![](https://ae01.alicdn.com/kf/S036521fda91b4f49876ebb261c8623d16.jpg)  
+
 ## Other resources
 [Backgrounds for theme creation](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/Wall.rar)  
