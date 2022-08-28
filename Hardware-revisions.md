@@ -1,9 +1,9 @@
 # Hardware revisions
 
 There is several hardware revisions of the Turing Smart Screen:
-* version A [[version A|version-a]]
-* version B
-* version "flagship"
+* [[version A|Hardware-revisions#version-a]]
+* [[version B|Hardware-revisions#version-b]]
+* [[version "flagship"|Hardware-revisions#version-flagship]]
 
 See below how to identify which model you have
 
