@@ -101,5 +101,17 @@ The `STATS` entry defines all the computer HW sensors & metrics that can be disp
   * total size as text (Gb)
   * free space as text (Gb)
 
+**Do not remove any entry in the STATS section! Hide metrics using the `SHOW: False` setting instead**  
 
+Every metric has an `INTERVAL` parameter in seconds between two redraw of the value.  
+Longer intervals lower CPU usage, but cause data to be refreshed more slowly on screen.  
+Small values will display near real time data on screen, but may cause significant CPU usage or fill the asynchronous request queue if requests are added faster than they are processed by display.  
+
+2 types of metrics exist:
+* `GRAPH` metrics
+* `TEXT` metrics
+
+#### `GRAPH` metrics
+
+#### `TEXT` metrics
 
