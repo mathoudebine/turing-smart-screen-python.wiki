@@ -12,6 +12,16 @@ If you want a more up-to-date version, you can clone the repository with Git.
 Install required Python modules for this project:  
 `python3 -m pip -r requirements.txt`   
 
-### 4. Plug the screen
-Plug your Turing / XuanFang display to your computer (install the drivers on Windows if necessary)
+### 4. Edit the configuration
+Plug your Turing / XuanFang display to your computer (install the drivers on Windows if necessary)  
+[Identify your hardware revision (version A or version B/flagship)](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Hardware-revisions)  
+Edit the `config.yaml` in the root directory and edit as you like:  
+* `COM_PORT` (keep AUTO for auto-discovery)
+* `THEME` to choose a theme from the `res/themes` folder
+* `BRIGHTNESS`
+* `REVISION` to indicate hardware revision identified above (A or B)
 
+### 5. Start the program
+In a terminal, run `python3 main.py`, `python3.exe .\main.py`, `py -3 main.py` ... depending on your OS  
+You should now see animated content on your Turing display!  
+If you find some issues, please [search or report it here](https://github.com/mathoudebine/turing-smart-screen-python/issues)
