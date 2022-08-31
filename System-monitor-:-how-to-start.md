@@ -24,4 +24,5 @@ Edit the `config.yaml` in the root directory and edit as you like:
 ### 5. Start the program
 In a terminal, run `python3 main.py`, `python3.exe .\main.py`, `py -3 main.py` ... depending on your OS  
 You should now see animated content on your Turing display!  
+If program is not working, test your screen first with `python3 simple_program.py`. If this works, your `config.yaml` / `theme.yaml` may contains errors.
 If you find some issues, please [search or report it here](https://github.com/mathoudebine/turing-smart-screen-python/issues)
