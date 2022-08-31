@@ -58,7 +58,7 @@ The `static_text` entry defines some text to be displayed once at boot, like lab
 Entries in `static_text` must have unique names.
 
 Texts are drawn in the order they are listed, the top text will be drawn first.  
-You can specify a font .ttf filename (fetched from res/fonts/ folder) as well as a font size and font color. For text to have a transparent background, you must provide the path to the image you use as background picture. 
+You can specify a font .ttf filename (fetched from res/fonts/ folder) as well as a font size and font color. For text to have a transparent background, you must provide the path to the image you used as background picture in `BACKGROUND_IMAGE` instead.  
 
 ```yaml
 static_images:
@@ -113,5 +113,48 @@ Small values will display near real time data on screen, but may cause significa
 
 #### `GRAPH` metrics
 
+`GRAPH` metrics are displayed as horizontal progress bars.  
+Customization options:
+* `BAR_COLOR` RGB color for the filled part of the bar.  
+* `BACKGROUND_COLOR` RGB color for the empty part of the bar. For progress bars to have a transparent background, you must provide the path to the image you used as background picture in `BACKGROUND_IMAGE` instead. 
+* `BAR_OUTLINE` Whether to show outline or not. The outline will have the same color as the bar.  
+* `MIN_VALUE` and `MAX_VALUE` must generally not be edited, they are set to [0,100] because they display usages values (%).  
+
+```yaml
+  DISK:
+    USED:
+      GRAPH:
+        SHOW: True
+        X: 155
+        Y: 345
+        WIDTH: 150
+        HEIGHT: 15
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 0, 0, 255
+        BAR_OUTLINE: False
+        BACKGROUND_COLOR: 0, 0, 0
+        # BACKGROUND_IMAGE: background.png
+```
+
 #### `TEXT` metrics
+
+`TEXT` metrics are displayed as horizontal texts.  
+Customization options:
+* `FONT` font .ttf filename (fetched from res/fonts/ folder).   
+* `BACKGROUND_COLOR` RGB color for the empty part of the bar. For progress bars to have a transparent background, you must provide the path to the image you used as background picture in `BACKGROUND_IMAGE` instead.  
+
+```yaml
+  CPU:
+    PERCENTAGE:
+      TEXT:
+        SHOW: True
+        X: 250
+        Y: 13
+        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+        FONT_SIZE: 23
+        FONT_COLOR: 255, 255, 255
+        BACKGROUND_COLOR: 132, 154, 165
+        # BACKGROUND_IMAGE: background.png
+```
 
