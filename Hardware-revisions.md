@@ -1,5 +1,5 @@
 ## Common characteristics
-<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/pics/smart-screen-3.webp" width="500"/>
+<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/smart-screen-3.webp" width="500"/>
 
 - MCU – WCH [CH552T](http://www.wch-ic.com/products/CH552.html) 8-bit E8051 core MCU for USB devices  
 
@@ -18,7 +18,7 @@ This is the Turing Smart Screen first version.
 It has no backplate on the rear side, and some electronic components are directly available.  
 There is 2 USB-C ports, both in the same orientation.  
 The mention "Turing Smart Screen" is visible.  
-<a href="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/pics/VersionA.webp" width="700"/></a>
+<a href="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionA.webp" width="700"/></a>
 
 ## Version B
 This is the new Turing Smart Screen version.  
@@ -30,4 +30,4 @@ Version "flagship" is the same hardware as the version B.
 This product offers a backplate with screws covering the rear side electronics.  
 The backplate is lit by RGB LEDs that can be color-controlled.
 Command set for the "flagship" version are the same as version B.
-<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/pics/VersionFlagship.jpg" width="500"/>
+<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionFlagship.jpg" width="500"/>
