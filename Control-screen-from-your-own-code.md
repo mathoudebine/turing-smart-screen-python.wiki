@@ -83,19 +83,20 @@ lcd_comm.DisplayBitmap(background)
 # Display a custom picture
 lcd_comm.DisplayBitmap("logo/icon.png", x=100, y=100)
 ```
-
+If you do not specify `x` and `y`, picture is displayed at 0,0 (top left corner).
+If you do not specify `width` and `height`, they are detected from your picture.
 
 #### Text
 ```python
 # Display custom text with solid background
-lcd_comm.DisplayText("Custom italic text", 5, 150,
+lcd_comm.DisplayText("Custom italic text", x=5, y=150,
                      font="roboto/Roboto-Italic.ttf",
                      font_size=30,
                      font_color=(0, 0, 255),
                      background_color=(255, 255, 0))
 
 # Display custom text with transparent background
-lcd_comm.DisplayText("Transparent bold text", 5, 250,
+lcd_comm.DisplayText("Transparent bold text", x=5, y=250,
                      font="geforce/GeForce-Bold.ttf",
                      font_size=30,
                      font_color=(255, 255, 255),
@@ -107,14 +108,14 @@ For text to have a transparent background, you must provide the path to the imag
 #### Progress bars
 ```python
 # Progress bar with solid background and outline
-lcd_comm.DisplayProgressBar(10, 40,
+lcd_comm.DisplayProgressBar(x=10, y=40,
                             width=140, height=30,
                             min_value=0, max_value=100, value=bar_value,
                             bar_color=(255, 255, 0), bar_outline=True,
                             background_image=background)
 
 # Progress bar with transparent background and no outline
-lcd_comm.DisplayProgressBar(160, 40,
+lcd_comm.DisplayProgressBar(x=160, y=40,
                             width=140, height=30,
                             min_value=0, max_value=19, value=bar_value,
                             bar_color=(0, 255, 0), bar_outline=False,
