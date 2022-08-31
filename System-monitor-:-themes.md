@@ -29,7 +29,7 @@ display:
 
 ### `static_images` entry
 The `static_images` entry defines some pictures to be displayed once at boot, like a background picture.  
-**This entry is mandatory, but can be empty.  **
+**This entry is mandatory, but can be empty.**  
 
 Classic images formats are supported: jpg, png, etc. Run `python3 -m PIL` to get all supported formats.  
 Images are fetch from the theme sub-folder.  
