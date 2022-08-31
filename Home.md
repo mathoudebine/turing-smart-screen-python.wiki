@@ -3,7 +3,7 @@
 This wiki will host the documentation for this project that has been moved from the README.md
 
 There are 2 possible uses of this project Python code:
-* **[as a standalone code](#system-monitor)**: System Monitor
+* **[System Monitor](#system-monitor)**, a standalone program working with themes
 * **[integrated in your project](#integrate-in-your-project)**, to control the display from your own Python code
 
 ## System monitor
