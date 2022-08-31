@@ -82,5 +82,24 @@ static_images:
     BACKGROUND_IMAGE: background.png
 ```
 
+### `STATS` entry
+The `STATS` entry defines all the computer HW sensors & metrics that can be displayed on screen:
+* CPU:
+  * usage as text (%) and graph
+  * frequency as text (GHz)
+  * average loads in the latest 1/5/15 minutes as text (%)
+  * temperature as text (°C)
+* GPU:
+  * usage as text (%) and graph
+  * GPU memory usage as text (%) and graph
+  * temperature as text (°C)
+* MEMORY:
+  * Swap usage as graph
+  * (virtual) usage as text (% and Mb) and graph
+* DISK:
+  * usage as text (Gb) and graph
+  * total size as text (Gb)
+  * free space as text (Gb)
+
 
 
