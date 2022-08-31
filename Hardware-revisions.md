@@ -1,14 +1,17 @@
-There is several hardware revisions of the Turing Smart Screen:
-* [[version A|Hardware-revisions#version-a]]
-* [[version B|Hardware-revisions#version-b]]
-* [[version "flagship"|Hardware-revisions#version-flagship]]
-
-See below how to identify which model you have
-
 ## Common characteristics
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/pics/smart-screen-3.webp" width="500"/>
 
-- MCU – WCH [CH552T](http://www.wch-ic.com/products/CH552.html) 8-bit E8051 core MCU for USB devices
+- MCU – WCH [CH552T](http://www.wch-ic.com/products/CH552.html) 8-bit E8051 core MCU for USB devices  
+
+The Turing Smart Screen is a 3.5" USB-C display that shows as a serial port once connected.
+It cannot be seen by the operating system as a monitor but pictures can be displayed on it.  
+A [Windows-only software is available](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Vendor-apps) is provided by the vendor to manage this display.
+This software allows creating themes to display your computer sensors on the screen, but does not offer a simple way to display custom pictures or text.
+
+There are several hardware revisions of the Turing Smart Screen:
+* [[version A|Hardware-revisions#version-a]]
+* [[version B|Hardware-revisions#version-b]]
+* [[version "flagship"|Hardware-revisions#version-flagship]]
 
 ## Version A
 This is the Turing Smart Screen first version.  
