@@ -4,12 +4,12 @@ A theme folder contains a `theme.yaml` and optionally some pictures like a backg
 It can be easily shared with the community: just share the theme sub-foler.  
 The theme used at startup is specified in `config.yaml` at repository root.
 
-| ⚠ Do not remove entries from this file! You can hide content with the `SHOW: False` setting instead |
-|------------------------------------------------------------------------------------------------------|
-
 ## theme.yaml
 The mandatory `theme.yaml` file defines what to show on the screen and where to show it.
-The file is structured in several entries:
+The file is structured in several entries.
+
+| ⚠ Do not remove entries from this file! You can hide content with the `SHOW: False` setting instead |
+|------------------------------------------------------------------------------------------------------|
 
 ### `display` entry
 The `display` entry defines the display specific configuration for this theme:
