@@ -1,7 +1,7 @@
 This repository can be used to easily control your display from external Python code.  
 This was the main purpose before release 2.0.0, and is still possible with latest releases because code has been made modular.
 
-**A full example exists in `simple-program.py`**
+**Code on this page is extracted from the full example in `simple-program.py`**
 
 ### Import required modules
 In your Pyhon code, import LcdComm modules.
