@@ -1,5 +1,3 @@
-# Hardware revisions
-
 There is several hardware revisions of the Turing Smart Screen:
 * [[version A|Hardware-revisions#version-a]]
 * [[version B|Hardware-revisions#version-b]]
