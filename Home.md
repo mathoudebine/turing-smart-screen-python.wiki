@@ -11,7 +11,7 @@ There are 2 possible uses of this project Python code:
 [[Themes: create & edit|System-monitor-:-themes]]
 
 ## Integrate in your project
-[[Control the display from your own Python code|Use-as-library]]
+[[Control the display from your own Python code|Control-screen-from-your-own-code]]
 
 ## Other resources
 [[Hardware revisions|Hardware-revisions]]  
