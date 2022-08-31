@@ -1,6 +1,10 @@
 # Welcome to the turing-smart-screen-python wiki!
 
-This wiki will host the documentation for this project that will be moved from the README.md
+This wiki will host the documentation for this project that has been moved from the README.md
+
+There are 2 possible uses of this project Python code:
+* **as a standalone code**: System Monitor
+* **integrated in project**, to control the display from your own Python code
 
 ## System monitor
 [[How to start|System-monitor-:-how-to-start]]  
