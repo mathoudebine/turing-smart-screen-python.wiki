@@ -6,7 +6,7 @@ This wiki will host the documentation for this project that will be moved from t
 
 ### System monitor
 [[How to start|How-to-start]]  
-[[Themes: create & edit|System-monitor-:-create-&-edit-themes]]
+[[Themes: create & edit|System-monitor-:-create-\&-edit-themes]]
 
 ### Other
 [[Hardware revisions|Hardware-revisions]]  
