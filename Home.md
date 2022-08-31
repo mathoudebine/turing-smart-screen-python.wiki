@@ -5,7 +5,7 @@ This wiki will host the documentation for this project that will be moved from t
 ## Pages  
 
 ### System monitor
-[[How to start|How-to-start]]  
+[[How to start|System-monitor-:-how-to-start]]  
 [[Themes: create & edit|System-monitor-:-themes]]
 
 ### Other
