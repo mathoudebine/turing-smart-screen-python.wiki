@@ -1,7 +1,7 @@
 The System Monitor (`main.py`) uses themes to display your computer HW sensors & metrics.  
 Themes are located in `res/themes`, each in a sub-folder.  
 A theme folder contains a `theme.yaml` and optionally some pictures like a background picture, logos etc.
-It can be easily shared with the community: just share the theme sub-foler.
+It can be easily shared with the community: just share the theme sub-foler.  
 The theme used at startup is specified in `config.yaml` at repository root.
 
 | ⚠ Do not remove entries from this file! You can hide content with the `SHOW: False` setting instead |
@@ -30,6 +30,7 @@ display:
 ### `static_images` entry
 The `static_images` entry defines some pictures to be displayed once at boot, like a background picture.  
 **This entry is mandatory, but can be empty.**  
+Entries in `static_images` must have unique names.
 
 Classic images formats are supported: jpg, png, etc. Run `python3 -m PIL` to get all supported formats.  
 Images are fetch from the theme sub-folder.  
@@ -49,6 +50,36 @@ static_images:
     Y: 100
     WIDTH: 50
     HEIGHT: 50
+```
+
+### `static_text` entry
+The `static_text` entry defines some text to be displayed once at boot, like labels.  
+**This entry is mandatory, but can be empty.**  
+Entries in `static_text` must have unique names.
+
+Texts are drawn in the order they are listed, the top text will be drawn first.  
+You can specify a font .ttf filename (fetched from res/fonts/ folder) as well as a font size and font color. For text to have a transparent background, you must provide the path to the image you use as background picture. 
+
+```yaml
+static_images:
+  DISK_USED_LABEL:
+    TEXT: "Used:"
+    X: 124
+    Y: 405
+    FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
+    FONT_SIZE: 23
+    FONT_COLOR: 255, 255, 255
+    BACKGROUND_COLOR: 132, 154, 165
+    # BACKGROUND_IMAGE: background.png
+  TRANSPARENT_TEXT:
+    TEXT: "MyText"
+    X: 200
+    Y: 200
+    FONT: geforce/GeForce-Bold.ttf
+    FONT_SIZE: 23
+    FONT_COLOR: 255, 255, 255
+    # BACKGROUND_COLOR: 132, 154, 165
+    BACKGROUND_IMAGE: background.png
 ```
 
 
