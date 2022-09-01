@@ -29,5 +29,5 @@ There is also 2 USB-C ports but they are located on different sides of the produ
 Version "flagship" is the same hardware as the version B.
 This product offers a backplate with screws covering the rear side electronics.  
 The backplate is lit by RGB LEDs that can be color-controlled.
-Command set for the "flagship" version are the same as version B.
+Command set for the "flagship" version are the same as version B.  
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionFlagship.jpg" width="500"/>
