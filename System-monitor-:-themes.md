@@ -144,6 +144,9 @@ Customization options:
 * `FONT` font .ttf filename (fetched from res/fonts/ folder).   
 * `BACKGROUND_COLOR` RGB color for the empty part of the bar. For progress bars to have a transparent background, you must provide the path to the image you used as background picture in `BACKGROUND_IMAGE` instead.  
 
+| ⚠ Use a monospace font, otherwise text size may vary and cause old values to not be erased properly by new values |
+|--------------------------------------------------------------------------------------------------------------------|
+
 ```yaml
   CPU:
     PERCENTAGE:
