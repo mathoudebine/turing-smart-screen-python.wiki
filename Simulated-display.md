@@ -20,7 +20,7 @@ lcd_comm = LcdSimulated(display_width=320,
 ## Use "Simulated LCD" mode
 A bitmap named `screencap.png` will be created and updated like the real display would.  
 You can open this bitmap and copy it to save a screenshot.  
-A webserver will also be started, serving a webpage displaying `screencap.png` with auto-refresh.  
+A webserver will also be started, serving a webpage on http://localhost:5678 displaying `screencap.png` with auto-refresh.  
 
 
 
