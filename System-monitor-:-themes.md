@@ -4,7 +4,7 @@ A theme folder contains a `theme.yaml` and optionally some pictures like a backg
 It can be easily shared with the community: just share the theme sub-foler.  
 The theme used at startup is specified in `config.yaml` at repository root.
   
-NOTE: when developing a new theme, you can use the ["simulated LCD" mode](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Simulated-display) instead of your screen to start/restart the System Monitor program quicker.  
+NOTE: when developing a new theme, you can use the [["simulated LCD" mode|Simulated-display]] instead of your screen to start/restart the System Monitor program quicker.  
   
 ## theme.yaml
 The mandatory `theme.yaml` file defines what to show on the screen and where to show it.
