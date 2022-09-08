@@ -3,10 +3,10 @@
 
 - MCU – WCH [CH552T](http://www.wch-ic.com/products/CH552.html) 8-bit E8051 core MCU for USB devices  
 
-The Turing Smart Screen is a 3.5" USB-C display that shows as a serial port once connected.
+The Turing / XuanFang Smart Screen is a 3.5" USB-C display that shows as a serial port once connected.
 It cannot be seen by the operating system as a monitor but pictures can be displayed on it.  
-A [Windows-only software is available](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Vendor-apps) is provided by the vendor to manage this display.
-This software allows creating themes to display your computer sensors on the screen, but does not offer a simple way to display custom pictures or text.
+A [Windows-only software is provided](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Vendor-apps) by the vendor to manage this display.
+The vendor app allows creating themes to display your computer sensors on the screen, but does not offer a simple way to display custom pictures or text.
 
 There are several hardware revisions of the Turing Smart Screen:
 * [[version A|Hardware-revisions#version-a]]
@@ -30,6 +30,6 @@ The rear side has the mention "Q002_V2.0" written.
 ## Version "flagship"
 Version "flagship" is the same hardware as the version B.
 This product offers a backplate with screws covering the rear side electronics.  
-The backplate is lit by RGB LEDs that can be color-controlled.
-Command set for the "flagship" version are the same as version B.  
+The backplate is lit on the sides by RGB LEDs that can be color-controlled.
+Command set for the "flagship" version is the same as version B.  
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionFlagship.jpg" width="500"/>
