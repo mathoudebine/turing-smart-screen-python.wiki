@@ -21,9 +21,11 @@ The mention "Turing Smart Screen" is visible.
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionA.webp" width="700"/></img>
 
 ## Version B
-This is the new Turing Smart Screen version.  
+This is the new Turing Smart Screen version, also named XuanFang smart screen.  
 This version does not use the same command set as the first version, there is also a new vendor app for Windows.  
-There is also 2 USB-C ports but they are located on different sides of the product.  
+There are 2 USB-C ports but they are located on different sides of the product.
+It has no backplate on the rear side, and some electronic components are directly available.  
+The rear side has the mention "Q002_V2.0" written.
 
 ## Version "flagship"
 Version "flagship" is the same hardware as the version B.
