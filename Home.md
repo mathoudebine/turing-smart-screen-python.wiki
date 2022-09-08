@@ -16,4 +16,4 @@ There are 2 possible uses of this project Python code:
 ## Other resources
 [[Hardware revisions|Hardware-revisions]]  
 [[Original vendor apps|Vendor-apps]]  
-[["Simulated LCD" mode|Simulated-display]]
+[[Simulated display|Simulated-display]]
