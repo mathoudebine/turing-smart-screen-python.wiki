@@ -19,7 +19,7 @@ Edit the `config.yaml` in the root directory and edit as you like:
 * `COM_PORT` (keep AUTO for auto-discovery)
 * `THEME` to choose a theme from the `res/themes` folder
 * `BRIGHTNESS`
-* `REVISION` to indicate hardware revision identified above (A or B)
+* `REVISION` to indicate hardware revision identified above (A, B or SIMU for simulated LCD)
 
 ### 5. Start the program
 In a terminal, run `python3 main.py`, `python3.exe .\main.py`, `py -3 main.py` ... depending on your OS  
