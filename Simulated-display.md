@@ -14,7 +14,7 @@ In `config.yaml` change `REVISION` to `REVISION: SIMU` then start the program.
 from library.lcd_simulated import LcdSimulated
 
 lcd_comm = LcdSimulated(display_width=320,
-                       display_height=480)
+                        display_height=480)
 ```
 
 ## Use "Simulated LCD" mode
