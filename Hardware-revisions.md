@@ -17,7 +17,7 @@ There are several hardware revisions of the Turing Smart Screen:
 This is the Turing Smart Screen first version.  
 It has no backplate on the rear side, and some electronic components are directly available.  
 There is 2 USB-C ports, both in the same orientation.  
-The mention "Turing Smart Screen" is visible.  
+The mention "Turing Smart Screen" is visible in English and Chinese.  
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionA.webp" width="700"/></img>
 
 ## Version B
