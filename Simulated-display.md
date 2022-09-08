@@ -1,5 +1,3 @@
-# "Simulated LCD" mode
-
 If you do not have a Turing LCD for now, or do not want to use it at some point, you can always use the "simulated LCD" mode included with this project.   
 The "simulated LCD" mode works for System Monitor and standalone code.  
 
