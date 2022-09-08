@@ -9,9 +9,6 @@ A [Windows-only software is provided](https://github.com/mathoudebine/turing-sma
 The vendor app allows creating themes to display your computer sensors on the screen, but does not offer a simple way to display custom pictures or text.
 
 There are several hardware revisions of the Turing Smart Screen:
-* [[version A|Hardware-revisions#version-a]]
-* [[version B|Hardware-revisions#version-b]]
-* [[version "flagship"|Hardware-revisions#version-flagship]]
 
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/AllVersions.jpg" width="1000"/></img>
 
