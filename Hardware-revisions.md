@@ -26,7 +26,7 @@ This version does not use the same command set as the first version, there is al
 There are 2 USB-C ports but they are located on different sides of the product.  
 It has no backplate on the rear side, and some electronic components are directly available.  
 The rear side has the mention "Q002_V2.0" written.  
-It is originally provided with ExtendScreen.exe software for Windows.  
+It is originally provided with [[ExtendScreen.exe software|Vendor-apps#version-b--flagship---vendor-app]] for Windows.  
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionB.jpg" width="700"/></img>
 
 ## Version "flagship"
@@ -34,5 +34,5 @@ Version "flagship" is the same hardware as the version B.
 This product offers a backplate with screws covering the rear side electronics.  
 The backplate is lit on the sides by RGB LEDs that can be color-controlled.  
 Command set for the "flagship" version is the same as version B.  
-It is originally provided with ExtendScreen.exe software for Windows.  
+It is originally provided with [[ExtendScreen.exe software|Vendor-apps#version-b--flagship---vendor-app]] for Windows.  
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionFlagship.jpg" width="700"/>
