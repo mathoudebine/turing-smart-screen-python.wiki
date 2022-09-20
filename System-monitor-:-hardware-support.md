@@ -11,5 +11,7 @@ Check this table to know if your hardware is supported by system monitor on your
 | Disk    | ❕ Only system disk                         | ❕ Only system disk                         | ❕ Only system disk                         | ❔            |
 | Network | ❌                                          | ❌                                          | ❌                                          | ❌            |
 
+Notes:
+- AMD GPU / Windows: some newer models (probably 2019+) are not supported by the pyadl library currently used for reading GPU stats.
 
 Feel free to add additional info to this table as a PR if you test on other OS / hardware.
