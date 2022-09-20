@@ -7,8 +7,8 @@ There are 2 possible uses of this project Python code:
 * **[integrated in your project](#integrate-in-your-project)**, to control the display from your own Python code
 
 ## System monitor
+**[[How to start|System-monitor-:-how-to-start]]**  
 [[Hardware support|System-monitor-:-hardware-support]]  
-[[How to start|System-monitor-:-how-to-start]]  
 [[Themes: create & edit|System-monitor-:-themes]]
 
 ## Integrate in your project
