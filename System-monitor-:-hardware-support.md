@@ -1,7 +1,8 @@
+Hardware support for system monitor depends on the HW manufacturer and the OS.  
+Check this table to know if your hardware is supported by system monitor on your OS: 
 
 | ✅ Supported | ❕ Supported with limitations | ❌ Unsupported | ❔ Untested |
 |-------------|------------------------------|---------------|------------|
-
 
 |         | Windows                                    | Linux                                      | macOS                                      | Raspberry Pi |
 |---------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------|
