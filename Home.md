@@ -15,6 +15,7 @@ There are 2 possible uses of this project Python code:
 [[Control the display from your own Python code|Control-screen-from-your-own-code]]
 
 ## Other resources
+[[Troubleshooting|troubleshooting]]  
 [[Hardware revisions|Hardware-revisions]]  
 [[Original vendor apps|Vendor-apps]]  
 [[Simulated display|Simulated-display]]
