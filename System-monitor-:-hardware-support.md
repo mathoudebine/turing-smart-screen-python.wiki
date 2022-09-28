@@ -15,8 +15,8 @@ Check this table to know if your hardware is supported by system monitor on your
 Notes:
 - CPU temperature not available on Windows platform (untested on macOS).
 - **AMD GPU / Windows:**  
+    - GPU memory usage not available.
     - Some newer models (probably 2019+) are not supported by the pyadl library currently used for reading GPU stats.  
-    - Memory usage value (Mb) not available, memory usage (%) available.
-- **Nvidia GPU / all platforms:** GPU usage (%) may be unsupported if this is not your main GPU (e.g. on a laptop with an integrated Intel GPU)
+- **Nvidia GPU / all platforms:** GPU usage may be unsupported if this is not your main GPU (e.g. on a laptop with an integrated Intel GPU)
 
 Feel free to add additional info to this table as a PR if you test on other OS / hardware.
