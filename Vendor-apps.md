@@ -5,9 +5,12 @@ This app is built in C# with Visual Studio.
 The app is different for each [[hardware revision|Hardware-revisions]]  
 
 ## Version A - vendor app
-This program is called "UsbMonitor.exe"  
+For the 3.5" version, this program is called "UsbMonitor.exe"  
 [Latest English version - 35inchENG.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/35inchENG.rar)  
 [Latest Chinese version - 35inchNEW.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/35inchNEW.rar)  
+
+For the 5" version, the default software is "UsbMonitorL.exe"
+[Latest English version for 5" display - 5inchENG.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/5inchENG.rar)
 
 ## Version B & "flagship" - vendor app
 This program is called "ExtendScreen.exe"  
