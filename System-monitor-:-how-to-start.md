@@ -25,5 +25,28 @@ Edit the `config.yaml` in the root directory and edit as you like:
 ### 5. Start the program
 In a terminal, run `python3 main.py`, `python3.exe .\main.py`, `py -3 main.py` ... depending on your OS  
 You should now see animated content on your Turing display!  
-If program is not working, test your screen first with `python3 simple_program.py`. If this works, your `config.yaml` / `theme.yaml` may contains errors.
+If program is not working, test your screen first with `python3 simple_program.py`. If this works, your `config.yaml` / `theme.yaml` may contains errors.  
 If you find some issues, please [search or report it here](https://github.com/mathoudebine/turing-smart-screen-python/issues)
+
+### 6. Run system monitor at startup
+This step depends on your OS. You can find online documentation by searching "[your OS] run program at startup".
+Here is the procedure for popular OS:
+#### a. Windows
+TODO
+#### b. Linux OS with systemd (Ubuntu, Debian...)
+A systemd configuration file is provided for this project in the `tools/` sub-folder.  
+Copy/move the `turing-smart-screen` folder to `/opt/` (or to use another folder, edit the service file line starting with WorkingDirectory=)  
+Install the systemd service by copying the provided configuration file using the command below.  
+
+```bash
+cp tools/turing-smart-screen-python.service /etc/systemd/system/
+```
+
+Enable, then start the new `turing-smart-screen-python.service`:
+```bash
+systemctl daemon-reload
+systemctl enable turing-smart-screen-python.service
+systemctl start turing-smart-screen-python.service
+```
+
+This service will now automatically run the python script on boot.
