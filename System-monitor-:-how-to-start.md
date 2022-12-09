@@ -18,7 +18,7 @@ Plug your Turing / XuanFang display to your computer (install the drivers on Win
 Edit the `config.yaml` in the root directory and edit as you like:  
 * `COM_PORT` (keep AUTO for auto-discovery)
 * `THEME` to choose a theme from the `res/themes` folder
-* `ETH` and `WLO` to identify your network cards
+* `ETH` and `WLO` to identify your network cards (leave the fields empty if you do not have such cards on your system)
 * `BRIGHTNESS`
 * `REVISION` to indicate hardware revision identified above (A, B or SIMU for simulated LCD)
 
