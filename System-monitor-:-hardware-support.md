@@ -5,7 +5,7 @@ Check this table to know if your hardware is supported by system monitor on your
 
 |         | Windows                                        | Linux                                        | macOS                                       | Raspberry Pi |
 |---------|------------------------------------------------|----------------------------------------------|---------------------------------------------|--------------|
-| CPU     | ✅ Intel <br/> ✅ AMD <br/> ❌ No CPU temperature | ✅ Intel <br/> ✅ AMD  <br/> ✅ CPU temperature | ✅ Intel <br/> ✅ AMD <br/> ❔ CPU temperature | ❔            |
+| CPU     | ✅ Intel <br/> ✅ AMD <br/> ❌ No CPU temperature | ✅ Intel <br/> ✅ AMD  <br/> ✅ CPU temperature | ✅ Intel <br/> ✅ AMD <br/> ❔ CPU temperature | ✅ ARM        |
 | GPU     | ❕ Nvidia <br/> ❕ AMD <br/> ❌ Multiple GPUs     | ❕ Nvidia <br/> ❕ AMD <br/> ❌ Multiple GPUs   | ❕ Nvidia <br/> ❕ AMD <br/> ❌ Multiple GPUs  | ❌            |
 | RAM     | ✅                                              | ✅                                            | ✅                                           | ❔            |
 | Disk    | ❕ Only system disk                             | ❕ Only system disk                           | ❕ Only system disk                          | ❔            |
