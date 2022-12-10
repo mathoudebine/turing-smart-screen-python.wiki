@@ -36,14 +36,17 @@ Here is the procedure for popular OS:
 Because the system monitor needs to be run as administrator on Windows, the only way to start it at boot is by creating a Scheduled Task.
 * From your search bar, search and open "Task Scheduler"
 * From the scheduler, select "Create Basic Task" from the right panel.
-* From the trigger page, select "When I log on".
+* From the trigger page, select **"When I log on"**.
 * From the action page, select "Start a program".
-* 
+* In the "program/script" field, browse and select the `pythonw.exe` program (note the 'w' in the name). It is usually located in `C:\Users\YourUser\AppData\Local\Programs\Python\Python3XX\`.
+* In the "Add arguments" field, enter `main.py`
+* In the "Start in" field, enter the complete path to the folder of this project e.g. `C:\Users\You\Documents\turing-smart-screen-python\`
+* In the "Finish" tab, select "Open the properties dialog for this task..."
+* In the Task Properties dialog on the General tab, select "Run with highest privileges"
 
-In the Create Task dialog, select the following:
-* General (tab), Run with highest privileges
-* Triggers (tab), New (button), Begin the task, At log on
-
+You now have created the scheduled task that will start your project at logon.  
+Be sure to have configured the system monitor correctly in `config.yaml`.  
+To test the task, on the left panel of the Task Scheduler select "Task Scheduler Library" then find your task in the list. Right-click on it and select "Run".  
 
 #### b. Linux OS with systemd (Ubuntu, Debian...)
 A systemd configuration file is provided for this project in the `tools/` sub-folder.  
