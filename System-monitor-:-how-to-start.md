@@ -59,11 +59,14 @@ Copy/move the `turing-smart-screen` folder to `/opt/` (or to use another folder,
 Install the systemd service by copying the provided configuration file using the command below.  
 
 ```bash
+# Note: you may need to run these commands as root / with sudo
 cp tools/turing-smart-screen-python.service /etc/systemd/system/
+chmod +x /etc/systemd/system/turing-smart-screen-python.service
 ```
 
 Enable, then start the new `turing-smart-screen-python.service`:
 ```bash
+# Note: you may need to run these commands as root / with sudo
 systemctl daemon-reload
 systemctl enable turing-smart-screen-python.service
 systemctl start turing-smart-screen-python.service
