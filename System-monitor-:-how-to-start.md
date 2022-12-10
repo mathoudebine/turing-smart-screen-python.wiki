@@ -50,7 +50,7 @@ Be sure to have configured the system monitor correctly in `config.yaml`.
 To test the task, on the left panel of the Task Scheduler select "Task Scheduler Library" then find your task in the list. Right-click on it and select "Run".  
 Use the Task Scheduler interface to start/stop the program from the task (right-click then "Run" / "End").  
 The system monitor will run in background with `pythonw.exe`.  
-If you have any trouble, temporarily replace "pythonw.exe` by `python.exe` from the same folder. The system monitor will open a command window with logs.  
+If you have any trouble, temporarily replace `pythonw.exe` by `python.exe` from the same folder. The system monitor will open a command window with logs.  
 
 
 #### b. Linux OS with systemd (Ubuntu, Debian...)
