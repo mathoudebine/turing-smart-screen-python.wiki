@@ -32,7 +32,14 @@ If you find some issues, please [search or report it here](https://github.com/ma
 This step depends on your OS. You can find online documentation by searching "[your OS] run program at startup".
 Here is the procedure for popular OS:
 #### a. Windows
-TODO
+Because the system monitor needs to be run as administrator on Windows, the only way to start it at boot is by creating a Scheduled Task.
+From your search bar, search and open "Task Scheduler"
+Create a Scheduled Task to trigger at log on.
+In the Create Task dialog, select the following:
+* General (tab), Run with highest privileges
+* Triggers (tab), New (button), Begin the task, At log on
+
+
 #### b. Linux OS with systemd (Ubuntu, Debian...)
 A systemd configuration file is provided for this project in the `tools/` sub-folder.  
 Copy/move the `turing-smart-screen` folder to `/opt/` (or to use another folder, edit the service file line starting with WorkingDirectory=)  
