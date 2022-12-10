@@ -8,9 +8,9 @@ In your Pyhon code, import LcdComm modules.
 
 ```python
 # Import only the modules for LCD communication
-from library.lcd_comm import Orientation
-from library.lcd_comm_rev_a import LcdCommRevA
-from library.lcd_comm_rev_b import LcdCommRevB
+from library.lcd.lcd_comm import Orientation
+from library.lcd.lcd_comm_rev_a import LcdCommRevA
+from library.lcd.lcd_comm_rev_b import LcdCommRevB
 ```
 
 These modules contains:
