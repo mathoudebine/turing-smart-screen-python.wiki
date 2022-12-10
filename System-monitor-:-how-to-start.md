@@ -31,10 +31,15 @@ If you find some issues, please [search or report it here](https://github.com/ma
 ### 6. Run system monitor at startup
 This step depends on your OS. You can find online documentation by searching "[your OS] run program at startup".
 Here is the procedure for popular OS:
+
 #### a. Windows
 Because the system monitor needs to be run as administrator on Windows, the only way to start it at boot is by creating a Scheduled Task.
-From your search bar, search and open "Task Scheduler"
-Create a Scheduled Task to trigger at log on.
+* From your search bar, search and open "Task Scheduler"
+* From the scheduler, select "Create Basic Task" from the right panel.
+* From the trigger page, select "When I log on".
+* From the action page, select "Start a program".
+* 
+
 In the Create Task dialog, select the following:
 * General (tab), Run with highest privileges
 * Triggers (tab), New (button), Begin the task, At log on
