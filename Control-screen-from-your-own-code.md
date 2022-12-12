@@ -53,7 +53,7 @@ lcd_comm.Reset()  # Optional, always initialize comm. after
 # Send initialization commands
 lcd_comm.InitializeComm()  # Mandatory!
 
-# Set brightness in % (warning: revision A display can get hot at high brightness!))
+# Set brightness in % (⚠️ revision A display can get hot at high brightness!))
 lcd_comm.SetBrightness(level=25)  # Optional
 
 # Set backplate RGB LED color (for supported HW only)
