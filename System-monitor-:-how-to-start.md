@@ -18,9 +18,12 @@ Plug your Turing / XuanFang display to your computer (install the drivers on Win
 Edit the `config.yaml` in the root directory and edit as you like:  
 * `COM_PORT` (keep AUTO for auto-discovery)
 * `THEME` to choose a theme from the `res/themes` folder
+* `HW_SENSORS` to choose a hardware sensors reading method (Python, LibreHardwareMonitor, or stubbed data)
 * `ETH` and `WLO` to identify your network cards (leave the fields empty if you do not have such cards on your system)
-* `BRIGHTNESS` in % (⚠️ revision A display can get hot at high brightness!)
 * `REVISION` to indicate hardware revision identified above (A, B or SIMU for simulated LCD)
+* `BRIGHTNESS` in % (⚠️ revision A display can get hot at high brightness!)
+* `DISPLAY_REVERSE` to reverse the screen orientation or not
+
 
 ### 5. Start the program
 In a terminal, run `python3 main.py`, `python3.exe .\main.py`, `py -3 main.py` ... depending on your OS  
