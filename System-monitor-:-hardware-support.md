@@ -1,4 +1,11 @@
 Hardware support for system monitor depends on the HW manufacturer and the OS.  
+
+On Windows platforms, you have 2 ways of getting hardware sensors:
+* LibreHardwareMonitor which offers optimal HW support, but requires administrator rights
+* Python libraries, with some HW limitations (see below)
+
+On other platforms (Linux, macOS) all HW sensors data will be fetched from Python libraries.
+
 Check this table to know if your hardware is supported by system monitor on your OS: 
 
 ✅ Supported / ❕ Supported with limitations (see notes below) / ❌ Unsupported / ❔ Untested
