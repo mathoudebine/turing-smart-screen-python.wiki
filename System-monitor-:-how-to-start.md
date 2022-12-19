@@ -30,8 +30,16 @@ In a terminal, run `python3 main.py`, `python3.exe .\main.py`, `py -3 main.py` .
 You should now see animated content on your Turing display!  
 If program is not working, test your screen first with `python3 simple_program.py`. If this works, your `config.yaml` / `theme.yaml` may contains errors.  
 If you find some issues, please [search or report it here](https://github.com/mathoudebine/turing-smart-screen-python/issues)
+While the program is running, a tray icon ![Icon](https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/icons/monitor-icon-17865/24.png) is created in your tray / status bar / notification area depending on your OS.
 
-### 6. Run system monitor at startup
+### 6. Stop the program
+To stop the program:
+* use the tray icon ![Icon](https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/icons/monitor-icon-17865/24.png) right-click on it and select "Exit"
+* from the terminal: enter Ctrl+C to stop the program
+
+Both ways will stop the program cleanly, by sending current frame to the screen before exit.
+
+### 7. Run system monitor at startup
 This step depends on your OS. You can find online documentation by searching "[your OS] run program at startup".
 Here is the procedure for popular OS:
 
