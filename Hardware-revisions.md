@@ -26,7 +26,7 @@ It is originally provided with [[UsbMonitor.exe software|Vendor-apps#version-a--
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionAWithBackplate.jpg" width="700"/></img>
 
 ### With separate mainboard
-<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionASeparateMainboard.jpg" width="400"/></img>
+<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionASeparateMainboard.jpg" width="300"/></img>
 
 ## Version B
 This is the new Turing Smart Screen version, also named XuanFang smart screen.  
