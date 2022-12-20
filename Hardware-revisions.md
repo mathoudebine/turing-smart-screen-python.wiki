@@ -26,6 +26,7 @@ It is originally provided with [[UsbMonitor.exe software|Vendor-apps#version-a--
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionAWithBackplate.jpg" width="700"/></img>
 
 ### With separate mainboard
+Note: for this version you may need to disable `self.lcd.Reset()` in `def initialize_display(self):` from `library/display.py`
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionASeparateMainboard.jpg" width="300"/></img>
 
 ## Version B
