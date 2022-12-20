@@ -14,7 +14,7 @@ There are several hardware revisions of the Turing Smart Screen:
 
 ## Version A
 This is the Turing Smart Screen first version.  
-There are several hardware version: with backplate, without backplate, with main board not attached to screen...
+There are several hardware version: with backplate, without backplate, with main board not attached to screen...  
 There is 2 USB-C ports.  
 The mention "Turing Smart Screen" is visible in English and Chinese when there is no backplate.  
 It is originally provided with [[UsbMonitor.exe software|Vendor-apps#version-a---vendor-app]] for Windows.  
