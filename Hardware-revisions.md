@@ -18,10 +18,10 @@ The mention "Turing Smart Screen" is visible in English and Chinese when there i
 It is originally provided with [[UsbMonitor.exe software|Vendor-apps#version-a---vendor-app]] for Windows.  
 Serial ID: USB35INCHIPS / USB35INCHIPSV2
 
-### Rear view without backplate
+### Without backplate
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionA.webp" width="700"/></img>
 
-### Rear view with backplate
+### With backplate
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionAWithBackplate.jpg" width="700"/></img>
 
 ### With separate mainboard
