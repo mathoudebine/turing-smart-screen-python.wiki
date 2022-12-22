@@ -18,6 +18,7 @@ There are several hardware version: with backplate, without backplate, with main
 There is 2 USB-C ports.  
 The mention "Turing Smart Screen" is visible in English and Chinese when there is no backplate.  
 It is originally provided with [[UsbMonitor.exe software|Vendor-apps#version-a---vendor-app]] for Windows.  
+Serial ID: USB35INCHIPS / USB35INCHIPSV2
 
 ### Rear view without backplate
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionA.webp" width="700"/></img>
