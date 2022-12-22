@@ -13,21 +13,21 @@ Install required Python modules for this project:
 `python3 -m pip install -r requirements.txt`   
 
 ### 4. Edit the configuration
-Plug your Turing / XuanFang display to your computer (install the drivers on Windows if necessary)  
-[Identify your hardware revision (version A or version B/flagship)](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Hardware-revisions)  
+Plug your smart screen to your computer (install the drivers on Windows if necessary)  
+[Identify your smart screen model](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Hardware-revisions)  
 Edit the `config.yaml` in the root directory and edit as you like:  
 * `COM_PORT` (keep AUTO for auto-discovery)
 * `THEME` to choose a theme from the `res/themes` folder
 * `HW_SENSORS` to choose a hardware sensors reading method (Python, LibreHardwareMonitor, or stubbed data)
 * `ETH` and `WLO` to identify your network cards (leave the fields empty if you do not have such cards on your system)
-* `REVISION` to indicate hardware revision identified above (A, B or SIMU for simulated LCD)
+* `REVISION` to indicate your smart screen model (A for Turing, B for XuanFang, or SIMU for simulated LCD)
 * `BRIGHTNESS` in % (⚠️ revision A display can get hot at high brightness!)
 * `DISPLAY_REVERSE` to reverse the screen orientation or not
 
 
 ### 5. Start the program
 In a terminal, run `python3 main.py`, `python3.exe .\main.py`, `py -3 main.py` ... depending on your OS  
-You should now see animated content on your Turing display!  
+You should now see animated content on your smart screen!  
 If program is not working, test your screen first with `python3 simple_program.py`. If this works, your `config.yaml` / `theme.yaml` may contains errors.  
 If you find some issues, please [search or report it here](https://github.com/mathoudebine/turing-smart-screen-python/issues)
 While the program is running, a tray icon ![Icon](https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/icons/monitor-icon-17865/24.png) is created in your tray / status bar / notification area depending on your OS.
