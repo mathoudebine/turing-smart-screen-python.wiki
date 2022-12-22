@@ -30,7 +30,7 @@ Note: for this version you may need to disable `self.lcd.Reset()` in `def initia
 
 ## XuanFang (rev. B & flagship)
 This screen has no official name but is commonly named "XuanFang" smart screen.  
-It is generally labeled "revision B" or "revision flagship" by resellers.  
+It is usually labeled "revision B" or "revision flagship" by resellers.  
 There are 2 USB-C ports but they are located on different sides of the product.  
 It is originally provided with [[ExtendScreen.exe software|Vendor-apps#version-b--flagship---vendor-app]] for Windows.  
 
