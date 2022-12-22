@@ -34,12 +34,12 @@ It is generally labeled "revision B" or "revision flagship" by resellers.
 There are 2 USB-C ports but they are located on different sides of the product.  
 It is originally provided with [[ExtendScreen.exe software|Vendor-apps#version-b--flagship---vendor-app]] for Windows.  
 
-### XuanFang "rev. B"  
+### Revision B
 It has no backplate on the rear side, and some electronic components are directly available.  
 The rear side has the mention "Q002_V2.0" written.  
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionB.jpg" width="700"/></img>
 
-### XuanFang "rev. flagship"
+### Revision flagship
 Rev. "flagship" is the same hardware and protocol as rev. B.  
 This product offers a backplate with screws covering the rear side electronics.  
 The backplate is lit on the sides by RGB LEDs that can be color-controlled.  
