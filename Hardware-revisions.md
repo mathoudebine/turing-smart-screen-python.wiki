@@ -1,6 +1,4 @@
 ## Common characteristics
-<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/smart-screen-3.webp" width="500"/>
-
 - MCU – WCH [CH552T](http://www.wch-ic.com/products/CH552.html) 8-bit E8051 core MCU for USB devices  
 
 The 3.5" USB-C smart screens show as a serial port once connected.  
