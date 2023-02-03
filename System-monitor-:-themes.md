@@ -1,12 +1,13 @@
+## Create/edit a theme
 The System Monitor (`main.py`) uses themes to display your computer HW sensors & metrics.  
 Themes are located in `res/themes`, each in a sub-folder.  
 A theme folder contains a `theme.yaml` and optionally some pictures like a background picture, logos etc.
 It can be easily shared with the community: just share the theme sub-foler.  
 The theme used at startup is specified in `config.yaml` at repository root.
   
-NOTE: when developing a new theme, it is quicker to use the Theme Editor instead of restarting the System Monitor for every change.  
+NOTE: when developing a new theme, start from an existing theme by copying and renaming its folder.  
 
-## Theme Editor
+## Open Theme Editor
 The `theme-editor.py` program allow to quickly develop/update a theme without the need to restart Turing Smart Screen to reload changes.
 ```
 Usage :
