@@ -19,7 +19,7 @@ Examples :
 
 ```
 When started, the program will open the selected theme YAML file in your default editor for `.yaml` files (e.g. Notepad++, VS Code...)  
-It will also open a preview window using the selected theme with stubbed data (not your real computer HW sensors).  
+It will also open an always-on-top window displaying a preview of the selected theme with stubbed data (not your real computer HW sensors).
 
 <img src="https://user-images.githubusercontent.com/38615348/216653874-26333d01-e872-45c6-bd02-92858a3cb6cf.png" height="800" />
 
