@@ -17,12 +17,14 @@ Examples :
         python3 theme-editor.py Cyberpunk
 
 ```
-When started, the program will open the selected theme YAML file in your default editor for `.yaml` files.  
+When started, the program will open the selected theme YAML file in your default editor for `.yaml` files (e.g. Notepad++, VS Code...)  
 It will also open a preview window using the selected theme with stubbed data (not your real computer HW sensors).  
 
-![theme-editor2](https://user-images.githubusercontent.com/38615348/216653874-26333d01-e872-45c6-bd02-92858a3cb6cf.png)
+<img src="https://user-images.githubusercontent.com/38615348/216653874-26333d01-e872-45c6-bd02-92858a3cb6cf.png" height="800" />
 
 Whenever you edit and save the `theme.yaml` file from your editor, the preview window will reload the theme with your new changes.  
+If the theme file does not open automatically, you can open it manually in the editor of your choice.  
+
 You can now edit your theme file following the next section:  
 
 ## theme.yaml
