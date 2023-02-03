@@ -5,7 +5,23 @@ It can be easily shared with the community: just share the theme sub-foler.
 The theme used at startup is specified in `config.yaml` at repository root.
   
 NOTE: when developing a new theme, it is quicker to use the Theme Editor instead of restarting the System Monitor for every change.  
-  
+
+## Theme Editor
+The `theme-editor.py` program allow to quickly develop/update a theme without the need to restart Turing Smart Screen to reload changes.
+```
+Usage :
+        python3 theme-editor.py theme-name
+Examples : 
+        python3 theme-editor.py 3.5inchTheme2
+        python3 theme-editor.py Landscape6Grid
+        python3 theme-editor.py Cyberpunk
+
+```
+When started, the program will open the selected theme YAML file in your default editor for `.yaml` files.
+It will also open a preview window using the selected theme with stubbed data (not your real computer HW sensors).
+Whenever you edit and save the `theme.yaml` file from your editor, the preview window will reload the theme with your new changes.
+You can now edit your theme file following the next section:
+
 ## theme.yaml
 The mandatory `theme.yaml` file defines what to show on the screen and where to show it.
 The file is structured in several entries.
