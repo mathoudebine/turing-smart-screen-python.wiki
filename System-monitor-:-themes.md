@@ -21,7 +21,7 @@ Examples :
 When started, the program will open the selected theme YAML file in your default editor for `.yaml` files (e.g. Notepad++, VS Code...)  
 It will also open an always-on-top window displaying a preview of the selected theme with stubbed data (not your real computer HW sensors).
 
-<img src="https://user-images.githubusercontent.com/38615348/216653874-26333d01-e872-45c6-bd02-92858a3cb6cf.png" height="800" />
+<img src="https://user-images.githubusercontent.com/38615348/216657006-3b71ee71-7782-43d9-833d-7c47bd25c32d.png" height="800" />
 
 Whenever you edit and save the `theme.yaml` file from your editor, the preview window will reload the theme with your new changes.  
 If the theme file does not open automatically, you can open it manually in the editor of your choice.  
