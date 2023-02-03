@@ -11,7 +11,7 @@ NOTE: when developing a new theme, start from an existing theme by copying and r
 The `theme-editor.py` program allow to quickly develop/update a theme without the need to restart Turing Smart Screen to reload changes.
 ```
 Usage :
-        python3 theme-editor.py theme-name
+        python3 theme-editor.py theme-name (= name of the folder in res/themes/)
 Examples : 
         python3 theme-editor.py 3.5inchTheme2
         python3 theme-editor.py Landscape6Grid
