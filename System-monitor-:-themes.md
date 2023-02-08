@@ -11,7 +11,7 @@ NOTE: when developing a new theme, start from an existing theme by copying and r
 If you have a theme you like from the original vendor app, you cannot import it directly to this program because the formats do not match.
 You can still extract the resources (PNGs) from the original theme using `tools/turing-theme-extractor.py`
 ```
-turing-theme-extractor.py "Dragon Ball.data"
+python3 turing-theme-extractor.py "Dragon Ball.data"
 ```
 The PNGs from the theme will be extracted to files, and you can use them to re-create the theme for this program by replacing content at the right place on top of the extracted background.
 
