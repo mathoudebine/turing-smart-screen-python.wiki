@@ -15,6 +15,9 @@ python3 turing-theme-extractor.py "Dragon Ball.data"
 ```
 The PNGs from the theme will be extracted to files, and you can use them to re-create the theme for this program by replacing content at the right place on top of the extracted background.
 
+Note: the default Turing/XuanFang themes resources have already been extracted to `res/themes/`: see the PNG at folder root
+Check also for existing themes in `res/themes/`: see sub-folders. Some Turing default theme have already been fully re-created.
+
 ## Open Theme Editor
 The `theme-editor.py` program allow to quickly develop/update a theme without the need to restart Turing Smart Screen to reload changes.
 ```
