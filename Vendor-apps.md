@@ -1,10 +1,10 @@
 # Original vendor apps
 
-Turing Smart screen are offered with a Windows app from the vendor.  
+Smart screens are offered with a Windows app from the vendor.  
 This app is built in C# with Visual Studio.  
-The app is different for each [[hardware revision|Hardware-revisions]]  
+The app is different for each [[hardware version|Hardware-revisions]]  
 
-## Version A - vendor app
+## Turing Smart Screen - vendor app
 For the 3.5" version, this program is called "UsbMonitor.exe"  
 [Latest English version - 35inchENG.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/35inchENG.rar)  
 [Latest Chinese version - 35inchNEW.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/35inchNEW.rar)  
@@ -12,7 +12,7 @@ For the 3.5" version, this program is called "UsbMonitor.exe"
 For the 5" version, the default software is "UsbMonitorL.exe"
 [Latest English version for 5" display - 5inchENG.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/5inchENG.rar)
 
-## Version B & "flagship" - vendor app
+## Xuanfang screen (Version B & "flagship") - vendor app
 This program is called "ExtendScreen.exe"  
 [Latest version - english and chinese - XFZX.zip](http://xf.allinking.com/XFZX/XFZX.zip?spm=a2g0o.detail.1000023.15.5dcc3979cpTA2l&file=XFZX.zip)  
 Check this link regularly for new versions  
