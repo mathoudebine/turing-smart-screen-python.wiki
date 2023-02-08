@@ -7,6 +7,20 @@ The theme used at startup is specified in `config.yaml` at repository root.
   
 NOTE: when developing a new theme, start from an existing theme by copying and renaming its folder.  
 
+### Import a theme from Turing / Xuanfang Windows app
+If you have a theme you like from the original vendor app, you cannot import it directly to this program because the formats do not match.
+You can still extract the resources (PNGs) from the original theme using `tools/turing-theme-extractor.py`
+```
+Usage :
+        turing theme-extractor.py path/to/theme-file.data
+Examples : 
+        turing theme-extractor.py "Dragon Ball.data"
+        turing theme-extractor.py "Pikachu theme.data"
+        turing theme-extractor.py NZXT_BLUR.data
+
+```
+The PNGs from the theme will be extracted to files, and you can use them to re-create the theme for this program by replacing content at the right place on top of the extracted background.
+
 ## Open Theme Editor
 The `theme-editor.py` program allow to quickly develop/update a theme without the need to restart Turing Smart Screen to reload changes.
 ```
