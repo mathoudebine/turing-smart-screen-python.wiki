@@ -29,7 +29,7 @@ Edit the `config.yaml` in the root directory and edit as you like:
 In a terminal, run `python3 main.py`, `python3.exe .\main.py`, `py -3 main.py` ... depending on your OS  
 You should now see animated content on your smart screen!  
 If program is not working, test your screen first with `python3 simple_program.py`. If this works, your `config.yaml` / `theme.yaml` may contains errors.  
-If you find some issues, please [search or report it here](https://github.com/mathoudebine/turing-smart-screen-python/issues)
+If you find some issues, please [search or report it here](https://github.com/mathoudebine/turing-smart-screen-python/issues)  
 While the program is running, a tray icon ![Icon](https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/icons/monitor-icon-17865/24.png) is created in your tray / status bar / notification area depending on your OS.
 
 ### 6. Stop the program
