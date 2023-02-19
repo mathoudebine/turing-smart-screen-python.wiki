@@ -3,9 +3,12 @@ The System Monitor (`main.py`) uses themes to display your computer HW sensors &
 Themes are located in `res/themes`, each in a sub-folder.  
 A theme folder contains a `theme.yaml` and optionally some pictures like a background picture, logos etc.
 It can be easily shared with the community: just share the theme sub-foler.  
-The theme used at startup is specified in `config.yaml` at repository root.
+The theme used at startup is specified in `config.yaml` at repository root.  
   
-NOTE: when developing a new theme, start from an existing theme by copying and renaming its folder.  
+#### Create a new theme
+When developing a new theme, do not start from existing themes as they do not contain all the sensors that can be displayed.  
+Instead, create a new sub-folder for your theme and copy `theme_example.yaml` into it as `theme.yaml`. 
+Then copy your PNG resources in your new sub-folder.
 
 #### Import a theme from Turing / Xuanfang Windows app
 If you have a theme you like from the original vendor app, you cannot import it directly to this program because the formats do not match.
@@ -17,8 +20,8 @@ The PNGs from the theme will be extracted to files.
 The first PNG is generally the background image/color and the 2nd PNG is the layers above. You can use an online tool to "merge PNG" to get a single file that you will use as background.png for your theme.
 You can then re-create the theme for the SYstem Monitor program by replacing content at the right place on top of the extracted background: se below.
 
-Note: the default Turing/XuanFang themes resources have already been extracted to `res/themes/`: see the PNG at folder root
-Check also for existing themes in `res/themes/`: see sub-folders. Some Turing default theme have already been fully re-created.
+Note: the default Turing/XuanFang themes resources have already been extracted to `res/themes/--Theme examples/`.  
+Check also for existing themes in `res/themes/`: see sub-folders. Some Turing default theme have already been fully re-created.  
 
 ## Open Theme Editor
 The `theme-editor.py` program allow to quickly develop/update a theme without the need to restart Turing Smart Screen to reload changes.
