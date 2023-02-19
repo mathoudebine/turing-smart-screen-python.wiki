@@ -21,7 +21,7 @@ Edit the `config.yaml` in the root directory and edit as you like:
 * `HW_SENSORS` to choose a hardware sensors reading method (Python, LibreHardwareMonitor, or stubbed data)
 * `ETH` and `WLO` to identify your network cards (leave the fields empty if you do not have such cards on your system)
 * `REVISION` to indicate your smart screen model (A for Turing, B for XuanFang, or SIMU for simulated LCD)
-* `BRIGHTNESS` in % (⚠️ Turing Smart screen (revision A) display can get hot at high brightness!)
+* `BRIGHTNESS` in % (⚠️ Turing Smart screen/revision A display can get hot at high brightness!)
 * `DISPLAY_REVERSE` to reverse the screen orientation or not
 
 
