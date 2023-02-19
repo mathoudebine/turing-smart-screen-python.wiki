@@ -7,8 +7,9 @@ The theme used at startup is specified in `config.yaml` at repository root.
   
 #### Create a new theme
 When developing a new theme, do not start from existing themes as they do not contain all the sensors that can be displayed.  
-Instead, create a new sub-folder for your theme and copy `theme_example.yaml` into it as `theme.yaml`. 
-Then copy your PNG resources in your new sub-folder.
+Instead, create a new sub-folder for your theme and copy `theme_example.yaml` into it as `theme.yaml`.  
+Then copy your PNG resources in your new sub-folder.  
+To edit your theme, use the Theme Editor (see below).
 
 #### Import a theme from Turing / Xuanfang Windows app
 If you have a theme you like from the original vendor app, you cannot import it directly to this program because the formats do not match.
