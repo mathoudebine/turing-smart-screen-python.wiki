@@ -49,9 +49,6 @@ You can now edit your theme file following the next section:
 The mandatory `theme.yaml` file defines what to show on the screen and where to show it.
 The file is structured in several entries.
 
-| ⚠ Do not remove entries from this file! You can hide content with the `SHOW: False` setting instead |
-|------------------------------------------------------------------------------------------------------|
-
 ### `display` entry
 The `display` entry defines the display specific configuration for this theme:
 * orientation
@@ -70,7 +67,6 @@ display:
 
 ### `static_images` entry
 The `static_images` entry defines some pictures to be displayed once at boot, like a background picture.  
-**This entry is mandatory, but can be empty.**  
 Entries in `static_images` must have unique names.
 
 Classic images formats are supported: jpg, png, etc. Run `python3 -m PIL` to get all supported formats.  
@@ -95,7 +91,6 @@ static_images:
 
 ### `static_text` entry
 The `static_text` entry defines some text to be displayed once at boot, like labels.  
-**This entry is mandatory, but can be empty.**  
 Entries in `static_text` must have unique names.
 
 Texts are drawn in the order they are listed, the top text will be drawn first.  
@@ -124,7 +119,7 @@ static_images:
 ```
 
 ### `STATS` entry
-The `STATS` entry defines all the computer HW sensors & metrics that can be displayed on screen:
+The `STATS` entry defines the computer HW sensors & metrics that are displayed on screen by the theme:
 * CPU:
   * usage as text (%) and graph
   * frequency as text (GHz)
@@ -141,8 +136,11 @@ The `STATS` entry defines all the computer HW sensors & metrics that can be disp
   * usage as text (Gb) and graph
   * total size as text (Gb)
   * free space as text (Gb)
-
-**Do not remove any entry in the STATS section! Hide metrics using the `SHOW: False` setting instead**  
+* NETWORK:
+  * for the two network interfaces (WLO and ETH):
+    * upload/download speed (automatic unit : B/s, M/s...)
+    * upload/download speed (automatic unit: B, M, G...)
+* DATE/TIME
 
 Every metric has an `INTERVAL` parameter in seconds between two redraw of the value.  
 Longer intervals lower CPU usage, but cause data to be refreshed more slowly on screen.  
