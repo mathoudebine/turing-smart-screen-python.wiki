@@ -19,7 +19,7 @@ python3 turing-theme-extractor.py "Dragon Ball.data"
 ```
 The PNGs from the theme will be extracted to files.  
 The first PNG is generally the background image/color and the 2nd PNG is the layers above. You can use an online tool to "merge PNG" to get a single file that you will use as background.png for your theme.
-You can then re-create the theme for the SYstem Monitor program by replacing content at the right place on top of the extracted background: se below.
+You can then re-create the theme for the System Monitor program by replacing content at the right place on top of the extracted background: see below.
 
 Note: the default Turing/XuanFang themes resources have already been extracted to `res/themes/--Theme examples/`.  
 Check also for existing themes in `res/themes/`: see sub-folders. Some Turing default theme have already been fully re-created.  
