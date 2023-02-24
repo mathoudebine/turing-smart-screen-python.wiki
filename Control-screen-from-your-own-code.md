@@ -48,7 +48,7 @@ You then have to initialize (and configure if needed) your display before using 
 
 ```python
 # Reset screen in case it was in an unstable state (screen is also cleared)
-lcd_comm.Reset()  # Optional, always initialize comm. after
+lcd_comm.Reset()  # Optional, always initialize comm. after that
 
 # Send initialization commands
 lcd_comm.InitializeComm()  # Mandatory!
