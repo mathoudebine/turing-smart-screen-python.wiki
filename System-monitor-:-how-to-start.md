@@ -12,21 +12,19 @@ If you want a more up-to-date version, you can clone the repository with Git.
 Install required Python modules for this project:  
 `python3 -m pip install -r requirements.txt`   
 
-### 4. Edit the configuration
+### 4. Configure system monitor
 Plug your smart screen to your computer (install the drivers on Windows if necessary)  
 [Identify your smart screen model](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Hardware-revisions)  
-Edit the `config.yaml` in the root directory and edit as you like:  
-* `COM_PORT` (keep AUTO for auto-discovery)
-* `THEME` to choose a theme from the `res/themes` folder
-* `HW_SENSORS` to choose a hardware sensors reading method (Python, LibreHardwareMonitor, or stubbed data)
-* `ETH` and `WLO` to identify your network cards (leave the fields empty if you do not have such cards on your system)
-* `REVISION` to indicate your smart screen model (A for Turing, B for XuanFang, or SIMU for [simulated LCD mode](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Simulated-display))
-* `BRIGHTNESS` in % (⚠️ Turing Smart screen/revision A display can get hot at high brightness!)
-* `DISPLAY_REVERSE` to reverse the screen orientation or not
 
+Start the configuration wizard: run `python3 configure.py`, `python.exe .\configure.py`, `py -3 configure.py` ... depending on your OS  
+Select your theme, display model, network interfaces... then click `Save settings`  
+<img src="https://user-images.githubusercontent.com/38615348/221564385-737d0b01-d439-4e24-9bb6-cce205958dc9.png" height="400" />  
+You can also edit the `config.yaml` manually in the root directory.  
 
 ### 5. Start the program
-In a terminal, run `python3 main.py`, `python3.exe .\main.py`, `py -3 main.py` ... depending on your OS  
+* From the configuration wizard, once you have configured the program, click on `Save and run`
+* In a terminal, run `python3 main.py`, `python3.exe .\main.py`, `py -3 main.py` ... depending on your OS  
+
 You should now see animated content on your smart screen!  
 If program is not working, test your screen first with `python3 simple_program.py`. If this works, your `config.yaml` / `theme.yaml` may contains errors.  
 If you find some issues, please [search or report it here](https://github.com/mathoudebine/turing-smart-screen-python/issues)  
