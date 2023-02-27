@@ -25,9 +25,9 @@ Note: the default Turing/XuanFang themes resources have already been extracted t
 Check also for existing themes in `res/themes/`: see sub-folders. Some Turing default theme have already been fully re-created.  
 
 ## Open Theme Editor
-The Theme Editor allow to quickly develop/update a theme without the need to restart Turing Smart Screen to reload changes.
-It can be started from the configuration wizard (`configure.py`): select a theme and click `Edit theme`.
-It can also be started from the command line:
+The Theme Editor allow to quickly develop/update a theme without the need to restart Turing Smart Screen to reload changes.  
+It can be started from the configuration wizard (`configure.py`): select a theme and click `Edit theme`.  
+It can also be started from the command line:  
 ```
 Usage :
         python3 theme-editor.py theme-name (= name of the folder in res/themes/)
