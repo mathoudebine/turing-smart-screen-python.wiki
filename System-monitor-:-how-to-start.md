@@ -17,6 +17,8 @@ Plug your smart screen to your computer (install the drivers on Windows if neces
 [Identify your smart screen model](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Hardware-revisions)  
 
 Start the configuration wizard: run `python3 configure.py`, `python.exe .\configure.py`, `py -3 configure.py` ... depending on your OS  
+Note: on Windows, run the wizard as administrator for best results (i.e. in a terminal run as admin.). If you don't have admin rights on your machine, just run it and follow instructions in red from the GUI.
+ 
 Select your theme, display model, network interfaces... then click `Save settings`  
 <img src="https://user-images.githubusercontent.com/38615348/221564385-737d0b01-d439-4e24-9bb6-cce205958dc9.png" height="400" />  
 You can also edit the `config.yaml` manually in the root directory.  
@@ -24,6 +26,8 @@ You can also edit the `config.yaml` manually in the root directory.
 ### 5. Start the program
 * From the configuration wizard, once you have configured the program, click on `Save and run`
 * In a terminal, run `python3 main.py`, `python3.exe .\main.py`, `py -3 main.py` ... depending on your OS  
+
+Note: if you selected "Auto" or "LibreHardwareMonitor" during configuration, then you need to start the program as administrator (i.e. in a terminal run as admin.).
 
 You should now see animated content on your smart screen!  
 If program is not working, test your screen first with `python3 simple_program.py`. If this works, your `config.yaml` / `theme.yaml` may contains errors.  
