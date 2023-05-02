@@ -10,7 +10,7 @@ If you want a more up-to-date version, you can clone the repository with Git.
 
 ### 3. Install Python modules  
 Install required Python modules for this project:  
-`python3 -m pip install -r requirements.txt`   
+`python3 -m pip install -r requirements.txt` / `python.exe -m pip install -r requirements.txt`  
 
 ### 4. Configure system monitor
 Plug your smart screen to your computer (install the drivers on Windows if necessary)  
