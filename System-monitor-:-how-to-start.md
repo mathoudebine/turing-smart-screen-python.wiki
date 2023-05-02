@@ -8,7 +8,7 @@ You can download a specific release from the [Releases sections](https://github.
 Click on a release then download "Source code" archive below.  
 If you want a more up-to-date version, you can clone the repository with Git.  
 
-### 3. Install Python modules  
+### 3. Install Python dependencies
 Install required Python modules for this project:  
 `python3 -m pip install -r requirements.txt` / `python.exe -m pip install -r requirements.txt`  
 
