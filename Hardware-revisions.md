@@ -1,3 +1,5 @@
+⚠️ Note: only the 3.5" hardware versions are supported for now. 5" support is in progress.
+
 ## Common characteristics
 - MCU – WCH [CH552T](http://www.wch-ic.com/products/CH552.html) 8-bit E8051 core MCU for USB devices  
 
