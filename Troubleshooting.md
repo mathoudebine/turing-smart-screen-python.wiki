@@ -23,7 +23,7 @@ dangerous. If this load is not intended to sandbox the assembly, please enable t
 loadFromRemoteSources switch.
 ```
 - **Cause**: Since .Net Framework 4.0, the ability to run code in assemblies loaded from a remote source is disabled by default. See https://learn.microsoft.com/en-us/dotnet/framework/configure-apps/file-schema/runtime/loadfromremotesources-element#remarks
-- **Fix**: find the path of your `python.exe` / `pythonw.exe` program using the command `where python` and create in the same folder `python.exe.config` and a `pythonw.exe.config` text files with both the following content:
+- **Fix**: find the path of your `python.exe` / `pythonw.exe` program using the command `where python` and create in the same folder `python.exe.config` and `pythonw.exe.config` text files with both the following content:
 ``` xml
 <configuration>  
    <runtime>  
