@@ -23,7 +23,12 @@ dangerous. If this load is not intended to sandbox the assembly, please enable t
 loadFromRemoteSources switch.
 ```
 - **Cause**: Since .Net Framework 4.0, the ability to run code in assemblies loaded from a remote source is disabled by default. See https://learn.microsoft.com/en-us/dotnet/framework/configure-apps/file-schema/runtime/loadfromremotesources-element#remarks
-- **Fix**: find the path of your `python.exe` / `pythonw.exe` program using the command `where python` and create in the same folder `python.exe.config` and `pythonw.exe.config` text files with both the following content:
+- **Fix**: go to the `external/LibreHardwareMonitor` folder of this project, then for each of the two `.dll` files do a right-click > Properties > click (or check) `Unblock`  
+If you do not have the `Unblock` option you can also do it using Powershell: open a Powershell command-line into the `external/LibreHardwareMonitor` folder and run:  
+``` powershell
+dir *.dll | Unblock-File
+```
+If this does not solve the issue, find the path of your `python.exe` / `pythonw.exe` program using the command `where python.exe` / `where pythonw.exe` and create in the same folder `python.exe.config` and `pythonw.exe.config` text files with both the following content:
 ``` xml
 <configuration>  
    <runtime>  
