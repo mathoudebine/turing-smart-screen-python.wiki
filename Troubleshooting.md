@@ -24,6 +24,8 @@ loadFromRemoteSources switch.
 ```
 - **Cause**: Since .Net Framework 4.0, the ability to run code in assemblies loaded from a remote source is disabled by default. See https://learn.microsoft.com/en-us/dotnet/framework/configure-apps/file-schema/runtime/loadfromremotesources-element#remarks
 - **Fix**: go to the `external/LibreHardwareMonitor` folder of this project, then for each of the two `.dll` files do a right-click > Properties > click (or check) `Unblock`  
+![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/140a32a4-f5b8-45bb-be6e-107795eac1c7)
+
 If you do not have the `Unblock` option you can also do it using Powershell: open a Powershell command-line into the `external/LibreHardwareMonitor` folder and run:  
 ``` powershell
 dir *.dll | Unblock-File
