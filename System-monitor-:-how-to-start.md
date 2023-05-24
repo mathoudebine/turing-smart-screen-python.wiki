@@ -30,7 +30,7 @@ You can also edit the `config.yaml` manually in the root directory.
 **Note:** if you selected "Auto" or "LibreHardwareMonitor" during configuration, then you need to start the program **as administrator** (i.e. in a terminal run as admin.). If you don't have admin rights on your computer, run the configuration wizard again and follow the instructions in red.
 
 You should now see animated content on your smart screen!  
-If program is not working, test your screen first with `python3 simple_program.py`. If this works, your `config.yaml` / `theme.yaml` may contains errors.  
+If program is not working, check the `log.log` file content, and the [Troubleshooting page](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting).
 If you find some issues, please [search or report it here](https://github.com/mathoudebine/turing-smart-screen-python/issues)  
 While the program is running, a tray icon ![Icon](https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/icons/monitor-icon-17865/24.png) is created in your tray / status bar / notification area depending on your OS.
 
@@ -63,7 +63,7 @@ Be sure to have configured the system monitor correctly in `config.yaml`.
 To test the task, on the left panel of the Task Scheduler select "Task Scheduler Library" then find your task in the list. Right-click on it and select "Run".  
 Use the Task Scheduler interface to start/stop the program from the task (right-click then "Run" / "End").  
 The system monitor will run in background with `pythonw.exe`.  
-If you have any trouble or the program does not start at boot, check the `log.log` file in the program folder for errors.  
+If you have any trouble or the program does not start at boot, check the `log.log` file in the program folder and the [Troubleshooting page](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting).
 
 
 #### b. Linux OS with systemd (Ubuntu, Debian...)
