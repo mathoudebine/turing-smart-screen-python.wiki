@@ -51,8 +51,8 @@ Because the system monitor needs to be run as administrator on Windows, the only
 * From the scheduler, select "Create Basic Task" from the right panel.
 * From the trigger page, select **"When I log on"**.
 * From the action page, select "Start a program".
-* In the "program/script" field, browse and select the `pythonw.exe` program (note the 'w' in the name). It is usually located in `C:\Users\YourUser\AppData\Local\Programs\Python\Python3XX\`.
-* In the "Add arguments" field, enter `main.py`
+* In the "program/script" field, browse and select the `pythonw.exe` program (note the 'w' in the name). To know where this program is located on your computer, run `where pythonw.exe`fro a command-line.
+* In the "Add arguments" field, just type `main.py`
 * In the "Start in" field, enter the complete path to the folder of this project e.g. `C:\Users\You\Documents\turing-smart-screen-python\`
 * In the "Finish" tab, select "Open the properties dialog for this task..."
 * In the Task Properties dialog on the General tab, select "Run with highest privileges"
