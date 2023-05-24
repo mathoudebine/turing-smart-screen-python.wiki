@@ -37,12 +37,22 @@ loadFromRemoteSources switch.
 - **Cause**: Python has been installed from official website, not from Microsoft Store
 - **Fix**: Use `py.exe` instead, or disable `python.exe` & `python3.exe` App Execution Aliases : [Windows 10](https://www.trishtech.com/2021/08/fix-python-command-launches-microsoft-store-in-windows-10/) or [Windows 11](https://www.elevenforum.com/t/turn-on-or-off-app-execution-aliases-in-windows-11.2681/)
 
-## [Linux / MacOS] "No supported GPU found" with an AMD GPU and Python 3.11+
+## [Linux / MacOS] "No supported GPU found" with an AMD GPU and Python > 3.11
 - **Symptoms**: System monitor displays "No supported GPU found" with an AMD GPU, and no GPU stats are displayed on the screen
-- **Cause**: For Python 3.11+, the `pyamdgpuinfo` library isn't available as pre-built Wheel package for Python3.11+ in Pip repositories.
-- **Fix**: Install some packages manually: you need `python3-dev`/`python3-devel` and `libdrm-dev`/`libdrm-devel`, then install `pyamdgpuinfo` manually with Pip:
+- **Cause**: For Python > 3.11, the `pyamdgpuinfo` library isn't available as pre-built Wheel package in Pip repositories.
+- **Fix**: Install some packages manually from your OS package manager: you need `python3-dev`/`python3-devel` and `libdrm-dev`/`libdrm-devel`, then install `pyamdgpuinfo` manually with Pip:
 ``` bash
 python3 -m pip install pyamdgpuinfo
 ```
 
 ## [All OS] Tkinter dependency not installed
+- **Symptoms**: Error message `[ERROR] Tkinter dependency not installed.` displayed when running `configure.py` or Theme Editor
+- **Cause**: Python Tkinter module is not installed on your system. The Tkinter module is used to display graphical elements like windows, buttons...
+- **Fix**: Because Tkinter has OS-specific code, it cannot be installed from Pip. It must be installed from your OS:
+    * **For Windows:** During Python3 installation you must have `tcl/tk` option checked:  
+    ![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/3f7ec074-8ba9-4d96-b4e6-346bdf128593)
+    * **For macOS:** if you installed Python from Homebrew: `brew install python-tk`
+    * **For Linux Debian:** `sudo apt install python3-tk`
+    * **For Linux Fedora:** `sudo dnf install python3-tkinter`
+    * **For Arch Linux / Manjaro**: install `tk` package with `pacman`
+    * **For other OS:** search the web for `install python3 tkinter for (your OS)`
