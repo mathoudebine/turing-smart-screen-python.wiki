@@ -1,4 +1,4 @@
-##  [All platforms] System monitor does not start: smart screen stay blank
+##  [All OS] System monitor does not start: smart screen stay blank
 
 Try to get error logs from the program: 
 * if you run the program from a command-line, errors from the Python interpreter will be printed in the same window
@@ -44,3 +44,5 @@ loadFromRemoteSources switch.
 ``` bash
 python3 -m pip install pyamdgpuinfo
 ```
+
+## [All OS] Tkinter dependency not installed
