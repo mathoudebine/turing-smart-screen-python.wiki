@@ -1,16 +1,14 @@
-⚠️ Note: only the 3.5" hardware versions are supported for now. 5" support is in progress.
-
 ## Common characteristics
-- MCU – WCH [CH552T](http://www.wch-ic.com/products/CH552.html) 8-bit E8051 core MCU for USB devices  
+- MCU – WCH [CH552T](http://www.wch-ic.com/products/CH552.html) 8-bit E8051 core MCU for 3.5" USB devices  
 
-The 3.5" USB-C smart screens show as a serial port once connected.  
-They cannot be seen by the operating system as monitors but pictures & dynamic content can be displayed on them.  
+The USB-C smart screens are detected as serial ports once connected.  
+They cannot be seen by the operating system as monitors, but pictures & dynamic content can be displayed on them.  
 A [Windows-only software is provided](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Vendor-apps) by the vendor to manage the display.
 The vendor app allows creating themes to display your computer sensors on the screen, but does not offer a simple way to display custom pictures or text.  
 
-Here are the 3.5" smart screen models supported by this project:
+Here are the smart screen models supported by this project:
 
-## Turing Smart Screen
+## Turing Smart Screen 3.5"
 This is the official smart screen made by Turing.  
 It is sometimes incorrectly labeled as "revision A" by resellers.  
 There is 2 USB-C ports.  
@@ -28,7 +26,7 @@ Serial ID: USB35INCHIPS / USB35INCHIPSV2
 Note: for this version you may need to disable `self.lcd.Reset()` in `def initialize_display(self):` from `library/display.py`  
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionASeparateMainboard.jpg" width="300"/></img>
 
-## XuanFang (rev. B & flagship)
+## XuanFang 3.5" (rev. B & flagship)
 This screen has no official name but is commonly named "XuanFang" smart screen.  
 It is usually labeled "revision B" or "revision flagship" by resellers.  
 There are 2 USB-C ports but they are located on different sides of the product.  
