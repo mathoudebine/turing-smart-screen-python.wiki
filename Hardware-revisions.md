@@ -29,6 +29,17 @@ Serial ID: USB35INCHIPS / USB35INCHIPSV2
 Note: for this version you may need to disable `self.lcd.Reset()` in `def initialize_display(self):` from `library/display.py`  
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionASeparateMainboard.jpg" width="300"/></img>
 
+## Turing 5" smart screen
+This 5" model made by Turing is also supported by this project (themes are different for 3.5" and 5" models)  
+There is a SD card slot, and 1 or 2 USB-C ports.  
+There may also be a MX-1.25 connector for motherboard USB connection.  
+Model is available in black or white casing.  
+
+This model can do a lot more than the 3.5" display: video background, SD card storage...  
+For now, only basic functions are supported, like for the 3.5" version.  
+
+![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/5c1fbd4f-9bc8-491d-84b0-bf3ffa65b1b1)
+
 ## XuanFang 3.5" (rev. B & flagship)
 This screen has no official name but is commonly named "XuanFang" smart screen.  
 It is usually labeled "revision B" or "revision flagship" by resellers.  
