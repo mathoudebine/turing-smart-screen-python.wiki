@@ -7,6 +7,9 @@ A [Windows-only software is provided](https://github.com/mathoudebine/turing-sma
 The vendor app allows creating themes to display your computer sensors on the screen, but does not offer a simple way to display custom pictures or text.  
 
 Here are the smart screen models supported by this project:
+* **Turing Smart Screen 3.5"**
+* **Turing Smart Screen 5"**
+* **XuanFang 3.5" (rev. B & flagship)**
 
 ## Turing Smart Screen 3.5"
 This is the official smart screen made by Turing.  
