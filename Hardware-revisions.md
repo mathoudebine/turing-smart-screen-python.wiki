@@ -44,6 +44,7 @@ For now, only basic functions are supported, like for the 3.5" version.
 This screen has no official name but is commonly named "XuanFang" smart screen.  
 It is usually labeled "revision B" or "revision flagship" by resellers.  
 There are 2 USB-C ports but they are located on different sides of the product.  
+There is also a JST ZH connector for motherboard USB connection.  
 It is originally provided with [[ExtendScreen.exe software|Vendor-apps#version-b--flagship---vendor-app]] for Windows.  
 
 ### Revision B
