@@ -14,7 +14,7 @@ For the 5" version, the default software is "UsbMonitorL.exe"
 
 ## Xuanfang screen (Version B & "flagship") - vendor app
 This program is called "ExtendScreen.exe"  
-[Latest version - english and chinese - XFZX.zip](https://xf.allinking.com/XFZX/XFZX.zip)  
+[Latest version - english and chinese - XFZX.zip](http://xf.allinking.com/XFZX/XFZX.zip)  
 Check this link regularly for new versions  
 
 If the program starts in Chinese language, here is how to change the language:
