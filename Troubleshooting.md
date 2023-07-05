@@ -63,3 +63,8 @@ python3 -m pip install pyamdgpuinfo
     * **For Linux Fedora:** `sudo dnf install python3-tkinter`
     * **For Arch Linux / Manjaro**: install `tk` package with `pacman`
     * **For other OS:** search the web for `install python3 tkinter for (your OS)`
+
+## [Linux] No tray icon in GNOME desktop environment
+- **Symptoms**: on GNOME desktop environment, when System Monitor is launched there is no tray icon displayed in the notification area
+- **Cause**: [Newer versions of GNOME desktop do not support legacy tray icons by default](https://bugzilla.gnome.org/show_bug.cgi?id=785956).
+- **Fix**: Install the ["AppIndicator and KStatusNotifierItem Support" extension](https://extensions.gnome.org/extension/615/appindicator-support/)
