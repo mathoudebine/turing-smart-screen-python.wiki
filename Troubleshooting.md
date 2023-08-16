@@ -47,8 +47,9 @@ If this does not solve the issue, find the path of your `python.exe` / `pythonw.
 ## [Linux / MacOS] "No supported GPU found" with an AMD GPU and Python > 3.11
 - **Symptoms**: System monitor displays "No supported GPU found" with an AMD GPU, and no GPU stats are displayed on the screen
 - **Cause**: For Python > 3.11, the `pyamdgpuinfo` library isn't available as pre-built Wheel package in Pip repositories.
-- **Fix**: Install some packages manually from your OS package manager: you need `python3-dev`/`python3-devel` and `libdrm-dev`/`libdrm-devel`, then install `pyamdgpuinfo` manually with Pip:
+- **Fix**: Install some packages manually from your OS package manager: you need `python3-dev`/`python3-devel` and `libdrm-dev`/`libdrm-devel`, then install `Cython` and `pyamdgpuinfo` manually with Pip:
 ``` bash
+python3 -m pip install Cython~=0.29.36
 python3 -m pip install pyamdgpuinfo
 ```
 
