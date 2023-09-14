@@ -73,5 +73,5 @@ python3 -m pip install pyamdgpuinfo
 ## [Raspberry Pi Zero / 1 / 2 / 3] Display refresh is too slow
 - **Symptoms**: with a RPi 0/1/2/3, displaying a full background image takes ~30s instead of ~2s
 - **Cause**: [USB support on Raspberry Pi models that use BCM2835/6/7 differs from the level of support found on PC hardware.](https://forums.raspberrypi.com/viewtopic.php?t=53832) On these machines the USB bus speed should be forced to USB1.1 because smart screens usually embed a USB1.1 controller.
-- **Fix**: Add a new line `dwc_otg.speed=1` to the `/boot/cmdline.txt` text file.
+- **Fix**: Add a new line `dwc_otg.speed=1` to the `/boot/cmdline.txt` text file and reboot.
 - **Limitations**: Ethernet will be much slower with this option enabled (~7 Mbit/s)
