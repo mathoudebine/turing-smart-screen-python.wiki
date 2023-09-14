@@ -1,5 +1,5 @@
 Operating systems supported : macOS, Windows, Linux (incl. Raspberry Pi) and all OS that support Python3  
-Note: If you have a Raspberry Pi 0/1/2/3 [follow these instructions.](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting#raspberry-pi-zero--1--2--3-display-refresh-is-too-slow)
+Note: If you have a Raspberry Pi 0/1/2/3 [follow this procedure first.](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting#raspberry-pi-zero--1--2--3-display-refresh-is-too-slow)
 
 ### 1. Install Python 3.x  
 Download and install the latest Python 3.x (min. 3.7) for your OS: https://www.python.org/downloads/  
