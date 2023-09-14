@@ -10,7 +10,7 @@ Check this table to know if your hardware is supported by system monitor on your
 
 ✅ Supported / ❕ Supported with limitations (see notes below) / ❌ Unsupported / ❔ Untested
 
-|         | Windows (LibreHardwareMonitor integration)               | Windows (Python libraries)                     | Linux                                      | macOS                                       | Raspberry Pi |
+|         | Windows (LibreHardwareMonitor integration)               | Windows (Python libraries)                     | Linux                                      | macOS                                       | Raspberry Pi ❕ |
 |---------|----------------------------------------------------------|------------------------------------------------|--------------------------------------------|---------------------------------------------|--------------|
 | CPU     | ✅ Intel <br/> ✅ AMD <br/>                                | ✅ Intel <br/> ✅ AMD <br/> ❌ No CPU temperature | ✅ Intel <br/> ✅ AMD  <br/>                 | ✅ Intel <br/> ✅ AMD <br/> ❔ CPU temperature | ✅ ARM        |
 | GPU     | ✅ Nvidia <br/> ❕ AMD <br/> ✅ Intel <br/> ❕ Multiple GPUs | ✅ Nvidia <br/> ❕ AMD (❌ not with Python 3.12+)<br/> ❕ Multiple GPUs     | ✅ Nvidia <br/> ❕ AMD (see note for Python 3.12+)<br/> ❕ Multiple GPUs | ✅ Nvidia <br/> ❕ AMD  (see note for Python 3.12+)<br/> ❕ Multiple GPUs  | ❌            |
