@@ -20,6 +20,8 @@ Check this table to know if your hardware is supported by system monitor on your
 
 
 Notes:
+- **Raspberry Pi 0 / 1 / 2 / 3:**
+    - If the display refresh is too slow, follow [this procedure.](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting#raspberry-pi-zero--1--2--3-display-refresh-is-too-slow)
 - **Multiple GPUs / all platforms:**  
     - You will not be able to display stats from several GPUs: the System Monitor will auto-select the best GPU to use for "GPU" stats
 - **AMD GPU / Linux & MacOS:**  
