@@ -25,7 +25,7 @@ Notes:
 - **Multiple GPUs / all platforms:**  
     - You will not be able to display stats from several GPUs: the System Monitor will auto-select the best GPU to use for "GPU" stats
 - **AMD GPU / Linux & MacOS:**  
-    - To get AMD GPU support on Linux or MacOS with Python 3.12+, check: https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting#linux--macos-no-supported-gpu-found-with-an-amd-gpu-and-python--311
+    - To get AMD GPU support on Linux or MacOS with Python 3.12+, [follow these instructions.](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting#linux--macos-no-supported-gpu-found-with-an-amd-gpu-and-python--311)
 - **AMD GPU / Windows:**  
     - AMD GPUs not yet supported with Python libraries and Python 3.12+: use LibreHardwareMonitor or downgrade your Python version
     - GPU memory usage not available (this is a hardware limitation: AMD GPUs do not offer a public API for this).
