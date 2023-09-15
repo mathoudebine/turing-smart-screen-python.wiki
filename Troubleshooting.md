@@ -49,7 +49,7 @@ If this does not solve the issue, find the path of your `python.exe` / `pythonw.
 - **Cause**: For Python > 3.11, the `pyamdgpuinfo` library isn't available as pre-built Wheel package in Pip repositories.
 - **Fix**: Install some packages manually from your OS package manager: you need `python3-dev`/`python3-devel` and `libdrm-dev`/`libdrm-devel`, then install `Cython` and `pyamdgpuinfo` manually with Pip:
 ``` bash
-python3 -m pip install Cython~=0.29.36
+python3 -m pip install Cython
 python3 -m pip install pyamdgpuinfo
 ```
 
