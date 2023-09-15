@@ -29,7 +29,7 @@ You can also edit the `config.yaml` manually in the root directory.
 * From the configuration wizard, once you have configured the program, click on `Save and run`
 * In a terminal, run `python3 main.py`, `python3.exe .\main.py`, `py -3 main.py` ... depending on your OS  
 
-**Note:** if you selected "Auto" or "LibreHardwareMonitor" during configuration, then you need to start the program **as administrator** (i.e. in a terminal run as admin.). If you don't have admin rights on your computer, run the configuration wizard again and follow the instructions in red.
+**Note:** if you are on Windows and selected "Automatic" or "LibreHardwareMonitor" as Hardware Monitoring during configuration, then you need to start the program **as administrator** (i.e. in a terminal run as admin.). If you don't have admin rights on your computer, run the configuration wizard again and follow the instructions in red.
 
 You should now see animated content on your smart screen!  
 If program is not working, check the `log.log` file content, and the [Troubleshooting page](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting).
