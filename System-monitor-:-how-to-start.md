@@ -10,6 +10,7 @@ Click on a release then download "Source code" archive below.
 If you want a more up-to-date version, you can clone the repository with Git.  
 
 ### 3. Install Python dependencies
+NOTE: it is recommended to create and use a Python virtual environment for this project because it needs specific versions of its dependencies.
 Install required Python modules for this project:  
 `python3 -m pip install -r requirements.txt` / `python.exe -m pip install -r requirements.txt`  
 
