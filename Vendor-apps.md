@@ -5,15 +5,15 @@ This app is built in C# with Visual Studio.
 The app is different for each [[hardware version|Hardware-revisions]]  
 
 ## Turing Smart Screen - vendor app
-For the 3.5" version, this program is called "UsbMonitor.exe"  
+For the 3.5" version, this program is called `UsbMonitor.exe`  
 [Latest English version - 35inchENG.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/35inchENG.rar)  
 [Latest Chinese version - 35inchNEW.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/35inchNEW.rar)  
 
-For the 5" version, the default software is "UsbMonitorL.exe"
+For the 5" version, the default software is `UsbMonitorL.exe`
 [Latest English version for 5" display - 5inchENG.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/5inchENG.rar)
 
 ## Xuanfang screen (Version B & "flagship") - vendor app
-This program is called "ExtendScreen.exe"  
+This program is called `ExtendScreen.exe`  
 [Latest version - english and chinese - XFZX.zip](http://xf.allinking.com/XFZX/XFZX.zip)  
 Check this link regularly for new versions  
 
@@ -21,6 +21,13 @@ If the program starts in Chinese language, here is how to change the language:
 ![](https://ae01.alicdn.com/kf/S0a28b01ce8184764bb6831026b0bee6dd.jpg)  
 ![](https://ae01.alicdn.com/kf/S943ffdd3f45246278bbc01ec6969f0086.jpg)  
 ![](https://ae01.alicdn.com/kf/S036521fda91b4f49876ebb261c8623d16.jpg)  
+
+## UsbPCMonitor - vendor app
+<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/UsbPCMonitor.jpg" width="600"/>
+The program is called `UsbPCMonitor.exe`
+It can be downloaded here:
+https://www.adrive.com/public/rpZfpm/0128200%20USBPCMonitorENG_2_1_4.rar
+https://drive.google.com/file/d/1E5UaRpRA716LKRF9FLgUFMnYGwYYXV6w/view?usp=sharing
 
 ## Other resources
 [Backgrounds for theme creation](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/Wall.rar)  
