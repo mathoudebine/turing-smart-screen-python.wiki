@@ -10,6 +10,7 @@ Here are the smart screen models supported by this project:
 * **Turing Smart Screen 3.5"**
 * **Turing Smart Screen 5"**
 * **XuanFang 3.5" (rev. B & flagship)**
+* **"UsbPCMonitor" 3.5" & 5"**
 
 ## Turing Smart Screen 3.5"
 This is the official smart screen made by Turing.  
