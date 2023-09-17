@@ -10,14 +10,14 @@ Here are the smart screen models supported by this project:
 * **Turing Smart Screen 3.5"**
 * **Turing Smart Screen 5"**
 * **XuanFang 3.5" (rev. B & flagship)**
-* **"UsbPCMonitor" 3.5" & 5"**
+* **_"UsbPCMonitor"_ 3.5" & 5"**
 
 ## Turing Smart Screen 3.5"
 This is the official smart screen made by Turing.  
 It is sometimes incorrectly labeled as "revision A" by resellers.  
 There is 2 USB-C ports.  
 The mention "Turing Smart Screen" is visible in English and Chinese when there is no backplate.  
-It is originally provided with [[UsbMonitor.exe software|Vendor-apps#version-a---vendor-app]] for Windows.  
+It is originally provided with [[UsbMonitor.exe software|Vendor-apps#turing-smart-screen---vendor-app]] for Windows.  
 Serial ID: USB35INCHIPS / USB35INCHIPSV2
 
 ### Without backplate
@@ -35,9 +35,10 @@ This 5" model made by Turing is also supported by this project (themes are diffe
 There is a SD card slot, and 1 or 2 USB-C ports.  
 There may also be a MX-1.25 connector for motherboard USB connection.  
 Model is available in black or white casing.  
+It is originally provided with [[UsbMonitorL.exe software|Vendor-apps#turing-smart-screen---vendor-app]] for Windows.  
 
 This model can do a lot more than the 3.5" display: video background, SD card storage...  
-For now, only basic functions are supported, like for the 3.5" version.  
+For now, only basic functions are supported by this project, like for the 3.5" version.  
 
 ![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/5c1fbd4f-9bc8-491d-84b0-bf3ffa65b1b1)
 
@@ -46,7 +47,7 @@ This screen has no official name but is commonly named "XuanFang" smart screen.
 It is usually labeled "revision B" or "revision flagship" by resellers.  
 There are 2 USB-C ports but they are located on different sides of the product.  
 There is also a JST ZH connector for motherboard USB connection.  
-It is originally provided with [[ExtendScreen.exe software|Vendor-apps#version-b--flagship---vendor-app]] for Windows.  
+It is originally provided with [[ExtendScreen.exe software|Vendor-apps#xuanfang-screen-version-b--flagship---vendor-app]] for Windows.  
 
 ### Revision B
 It has no backplate on the rear side, and some electronic components are directly available.  
@@ -58,3 +59,10 @@ Rev. "flagship" is the same hardware and protocol as rev. B.
 This product offers a backplate with screws covering the rear side electronics.  
 The backplate is lit on the sides by RGB LEDs that can be color-controlled.  
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionFlagship.jpg" width="700"/>
+
+## _"UsbPCMonitor"_ 3.5" & 5"
+No model or brand name indicated on the box or the product.  
+The product are visually similar to Turing 3.5" & 5" models (see above).  
+The 5" version has 2 USB-C connectors on the sides, and no SD card reader unlike the Turing one.  
+The only difference is that they are controlled by a proprietary Windows software named [[**UsbPCMonitor**|Vendor-apps#xuanfang-screen-version-b--flagship---vendor-app]]  
+<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/UsbPCMonitor.jpg" width="1000"/>
