@@ -64,6 +64,6 @@ The backplate is lit on the sides by RGB LEDs that can be color-controlled.
 No model or brand name indicated on the box or the product.  
 The product are visually similar to Turing 3.5" & 5" models (see above).  
 The 5" version has 2 USB-C connectors on the sides, and no SD card reader unlike the Turing one.  
-The only difference is that they are controlled by a proprietary Windows software named [[UsbPCMonitor.exe|#usbpcmonitor---vendor-app]]  
+The only difference is that they are controlled by a proprietary Windows software named [[UsbPCMonitor.exe|Vendor-apps#usbpcmonitor---vendor-app]]  
 
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/UsbPCMonitor.jpg" width="1000"/>
