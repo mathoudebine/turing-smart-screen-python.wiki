@@ -22,7 +22,9 @@ Start the configuration wizard: run `python3 configure.py`, `python.exe .\config
 **Note:** on Windows, run the wizard **as administrator** for best results (i.e. in a terminal run as admin.). If you don't have admin rights on your machine, just run it and follow instructions in red from the GUI.
  
 Select your theme, display model, network interfaces... then click `Save settings`  
-<img src="https://user-images.githubusercontent.com/38615348/221564385-737d0b01-d439-4e24-9bb6-cce205958dc9.png" height="400" />  
+
+<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/config_wizard.png" height="400" /> 
+ 
 You can also edit the `config.yaml` manually in the root directory.  
 
 ### 5. Start the program
