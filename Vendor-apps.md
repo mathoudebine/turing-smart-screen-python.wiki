@@ -23,9 +23,9 @@ If the program starts in Chinese language, here is how to change the language:
 ![](https://ae01.alicdn.com/kf/S036521fda91b4f49876ebb261c8623d16.jpg)  
 
 ## UsbPCMonitor - vendor app
-<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/UsbPCMonitor.jpg" width="600"/>
-The program is called `UsbPCMonitor.exe`
-It can be downloaded here:
+<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/UsbPCMonitor.jpg" width="600"/>  
+The program is called `UsbPCMonitor.exe`  
+It can be downloaded here:  
 https://www.adrive.com/public/rpZfpm/0128200%20USBPCMonitorENG_2_1_4.rar
 https://drive.google.com/file/d/1E5UaRpRA716LKRF9FLgUFMnYGwYYXV6w/view?usp=sharing
 
