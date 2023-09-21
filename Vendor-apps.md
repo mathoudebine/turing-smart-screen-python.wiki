@@ -8,9 +8,15 @@ Apps are not compatible between different models, because smart screens use spec
 Here is the list in case you need to find the original app that came with your smart screen:  
 
 ## Turing Smart Screen - vendor app
+
+### 3.5" version
+![H4ba5c5558e3c4d6980fb618a2f4493b3X](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/62636bc8-635d-4ba4-a7bd-d3746369281f)
+
 For the 3.5" version, this program is called `UsbMonitor.exe`  
 [Latest English version - 35inchENG.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/35inchENG.rar)  
 [Latest Chinese version - 35inchNEW.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/35inchNEW.rar)  
+
+### 5" version
 
 For the 5" version, the default software is `UsbMonitorL.exe`
 [Latest English version for 5" display - 5inchENG.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/5inchENG.rar)
