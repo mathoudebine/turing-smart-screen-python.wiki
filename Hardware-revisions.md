@@ -6,11 +6,12 @@ They cannot be seen by the operating system as monitors, but pictures & dynamic 
 A [Windows-only software is provided](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Vendor-apps) by the vendor to manage the display.
 The vendor app allows creating themes to display your computer sensors on the screen, but does not offer a simple way to display custom pictures or text.  
 
-Here are the smart screen models supported by this project:
+Here are the supported smart screen models for this project:
 * **Turing Smart Screen 3.5"**
 * **Turing Smart Screen 5"**
 * **XuanFang 3.5" (rev. B & flagship)**
 * **_"UsbPCMonitor"_ 3.5" & 5"**
+* Kipye Qiye Smart Display 3.5"**
 
 ## Turing Smart Screen 3.5"
 This is the official smart screen made by Turing.  
@@ -70,3 +71,10 @@ The 5" version has 2 USB-C connectors on the sides, and no SD card reader unlike
 The only difference is that they are controlled by a proprietary Windows software named [[UsbPCMonitor.exe|Vendor-apps#usbpcmonitor---vendor-app]]  
 
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/UsbPCMonitor.jpg" width="1000"/>
+
+## Kipye Qiye Smart Display 3.5"
+The Qiye 3.5" smart display is made by the Kipye company
+It is shipped in a box labeled "奇叶智显 Qi Ye Zhi Xian" which means "Qiye Smart Display"
+The product name "奇叶智显" is also engraved on top of the display front bezel.
+The screen has 2 USB-C ports: one on the top side and one recessed on the backplate.
+It is originally provided with a [[Windows software `奇叶KIPYE-English.zip`, the binary file is named `奇叶智显.exe` or `ãµÊÂÍÃ¤È.exe`|Vendor-apps#xuanfang-screen-version-b--flagship---vendor-app]].
