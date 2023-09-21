@@ -31,5 +31,19 @@ Latest version 2.1.4 can be downloaded here:
 https://www.adrive.com/public/rpZfpm/0128200%20USBPCMonitorENG_2_1_4.rar  
 https://drive.google.com/file/d/1E5UaRpRA716LKRF9FLgUFMnYGwYYXV6w/view?usp=sharing  
 
+## Kipye Qiye - vendor app
+
+<img src="https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/eaea66b2-736c-42d0-801d-d348cc24e811" width="700"/>  
+
+The program is called `奇叶智显.exe` or `ãµÊÂÍÃ¤È.exe`  
+It is packaged in a zip file named `奇叶KIPYE-English.zip`  
+Latest version 2.1.4 can be found on Kipye website in the Downloads section:  
+http://www.kipye.com/en/col.jsp?id=107
+
+Direct link: http://29077880.s21d.faiusrd.com/0/ABUIABBPGAAg_r_gnAYo3tylsAQ.zip?f=%E5%A5%87%E5%8F%B6KIPYE-English.zip&v=1669865466
+
+**NOTE:** the program may be hard to download from some world regions such as Europe. It may be necessary to use a VPN.
+
+
 ## Other resources
 [Backgrounds for theme creation](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/Wall.rar)  
