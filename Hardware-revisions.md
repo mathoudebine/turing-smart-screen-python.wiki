@@ -78,3 +78,5 @@ It is shipped in a box labeled "奇叶智显 Qi Ye Zhi Xian" which means "Qiye S
 The product name "奇叶智显" is also engraved on top of the display front bezel.  
 The screen has 2 USB-C ports: one on the top side and one recessed on the backplate.  
 It is originally provided with a [[Windows software `奇叶KIPYE-English.zip`, the binary file is named `奇叶智显.exe` or `ãµÊÂÍÃ¤È.exe`|Vendor-apps#xuanfang-screen-version-b--flagship---vendor-app]]
+
+<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/kipye-qiye-35.webp" width="7000"/>
