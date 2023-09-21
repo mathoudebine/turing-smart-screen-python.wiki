@@ -79,4 +79,4 @@ The product name "奇叶智显" is also engraved on top of the display front bez
 The screen has 2 USB-C ports: one on the top side and one recessed on the backplate.  
 It is originally provided with a [[Windows software 奇叶KIPYE-English.zip|Vendor-apps#xuanfang-screen-version-b--flagship---vendor-app]] , the binary file is named `奇叶智显.exe` or `ãµÊÂÍÃ¤È.exe`.
 
-<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/kipye-qiye-35.webp" width="7000"/>
+<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/kipye-qiye-35.webp" width="700"/>
