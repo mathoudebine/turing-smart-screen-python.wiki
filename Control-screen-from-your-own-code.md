@@ -23,7 +23,7 @@ These modules contains:
 ### Create LcdComm object
 First step in your program is to create a LcdComm object.  
 You need to identify your [[hardware revision|Hardware-revisions]].
-Then you can create an `LcdCommRevA` or `LcdCommRevB`
+Then you can create an `LcdCommRevA` / B / C / ... for your smart screen model
 
 ```python
 lcd_comm = LcdCommRevA(com_port="AUTO",
@@ -32,9 +32,7 @@ lcd_comm = LcdCommRevA(com_port="AUTO",
 
 # OR
 
-lcd_comm = LcdCommRevB(com_port="AUTO",
-                       display_width=320,
-                       display_height=480)
+lcd_comm = LcdCommRevB(...) / LcdCommRevC(...) / ...
 ```
 The given arguments are:
 * `com_port`: an absolute link to your serial port (`"/dev/tty3"`, `"COM3"`...) or `"AUTO"` to enable COM port autodiscovery
