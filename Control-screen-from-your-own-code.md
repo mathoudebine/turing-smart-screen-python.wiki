@@ -1,5 +1,5 @@
 This repository can be used to easily control your display from external Python code.  
-This was the main purpose before release 2.0.0, and is still possible with latest releases because code has been made modular.
+It will act as an abstraction library to handle specific protocols and capabilities of each supported smart screen models in a transparent way for the user. 
 
 **Code on this page is extracted from the full example in `simple-program.py`**
 
