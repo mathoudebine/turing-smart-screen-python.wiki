@@ -77,4 +77,4 @@ The Qiye 3.5" smart display is made by the Kipye company
 It is shipped in a box labeled "奇叶智显 Qi Ye Zhi Xian" which means "Qiye Smart Display"  
 The product name "奇叶智显" is also engraved on top of the display front bezel.  
 The screen has 2 USB-C ports: one on the top side and one recessed on the backplate.  
-It is originally provided with a [[Windows software `奇叶KIPYE-English.zip`, the binary file is named `奇叶智显.exe` or `ãµÊÂÍÃ¤È.exe`|Vendor-apps#xuanfang-screen-version-b--flagship---vendor-app]].
+It is originally provided with a [[Windows software `奇叶KIPYE-English.zip`, the binary file is named `奇叶智显.exe` or `ãµÊÂÍÃ¤È.exe`|Vendor-apps#xuanfang-screen-version-b--flagship---vendor-app]]
