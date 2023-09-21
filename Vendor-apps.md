@@ -1,8 +1,11 @@
 # Original vendor apps
 
 Smart screens are offered with a Windows app from the vendor.  
-This app is built in C# with Visual Studio.  
-The app is different for each [[hardware version|Hardware-revisions]]  
+These apps are usually built in C# with Visual Studio.  
+Some (like Turing apps) have been obfuscated to prevent decompile with tools like JetBrains DotPeek.  
+Apps are not compatible between different models, because smart screens use specific proprietary serial protocols to communicate.  
+
+Here is the list in case you need to find the original app that came with your smart screen:  
 
 ## Turing Smart Screen - vendor app
 For the 3.5" version, this program is called `UsbMonitor.exe`  
