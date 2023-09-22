@@ -1,5 +1,5 @@
 Operating systems supported : macOS, Windows, Linux (incl. Raspberry Pi) and all OS that support Python3  
-Note: If you have a Raspberry Pi 0/1/2/3 [follow this procedure first.](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting#raspberry-pi-zero--1--2--3-display-refresh-is-too-slow)
+Note: If you have a **Raspberry Pi 0/1/2/3** you may need to [follow this procedure to avoid your screen being too slow.](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting#raspberry-pi-zero--1--2--3-display-refresh-is-too-slow)
 
 If you encounter any issue following this procedure, check the [**Troubleshooting page**](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting). Most common issues are listed here.
 
