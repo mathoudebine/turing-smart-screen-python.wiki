@@ -2,7 +2,7 @@
 
 Try to get error logs from the program: 
 * if you run the program from a command-line, errors from the Python interpreter will be printed in the same window
-* if you run the program automatically at boot (e.g. from the Task Scheduler) you can find logs in the `log.log` file from the project main folder
+* if you run the program automatically at boot (e.g. from the Task Scheduler) or from the configuration wizard, you can find logs in the `log.log` file from the project main folder
 
 When you have located your error from the logs, search it on this page or in the [existing issues](https://github.com/mathoudebine/turing-smart-screen-python/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 
