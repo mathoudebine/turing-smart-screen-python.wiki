@@ -30,8 +30,8 @@ This program is called `ExtendScreen.exe`
 Check this link regularly for new versions  
 
 If the program starts in Chinese language, here is how to change the language:
-<img src="https://ae01.alicdn.com/kf/S0a28b01ce8184764bb6831026b0bee6dd.jpg" width="700"/>   
-<img src="https://ae01.alicdn.com/kf/S943ffdd3f45246278bbc01ec6969f0086.jpg" width="700"/>   
+<img src="https://ae01.alicdn.com/kf/S0a28b01ce8184764bb6831026b0bee6dd.jpg" width="5"/>   
+<img src="https://ae01.alicdn.com/kf/S943ffdd3f45246278bbc01ec6969f0086.jpg" width="500"/>   
 
 ## UsbPCMonitor - vendor app
 
