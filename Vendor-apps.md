@@ -48,7 +48,7 @@ https://drive.google.com/file/d/1E5UaRpRA716LKRF9FLgUFMnYGwYYXV6w/view?usp=shari
 
 The program is called `奇叶智显.exe` or `ãµÊÂÍÃ¤È.exe`  
 It is packaged in a zip file named `奇叶KIPYE-English.zip`  
-Latest version 2.1.4 can be found on Kipye website in the Downloads section:  
+Latest version can be found on Kipye website in the Downloads section:  
 http://www.kipye.com/en/col.jsp?id=107
 
 Direct link: http://29077880.s21d.faiusrd.com/0/ABUIABBPGAAg_r_gnAYo3tylsAQ.zip?f=%E5%A5%87%E5%8F%B6KIPYE-English.zip&v=1669865466
