@@ -10,7 +10,7 @@ Here is the list in case you need to find the original app that came with your s
 ## Turing Smart Screen - vendor app
 
 ### 3.5" version
-![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/62636bc8-635d-4ba4-a7bd-d3746369281f)
+<img src="https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/62636bc8-635d-4ba4-a7bd-d3746369281f" width="700"/>  
 
 For the 3.5" version, this program is called `UsbMonitor.exe`  
 [Latest English version - 35inchENG.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/35inchENG.rar)  
