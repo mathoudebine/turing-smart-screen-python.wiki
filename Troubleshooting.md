@@ -8,8 +8,8 @@ When you have located your error from the logs, search it on this page or in the
 
 ##  [All OS] My CPU / GPU / ... is missing some data
 
-Computer hardware support for system monitor depends on the HW manufacturer and the OS.
-Check [this compatibility page](https://github.com/mathoudebine/turing-smart-screen-python/wiki/System-monitor-%3A-hardware-support) to see if your hardware should be supported or not.
+Computer hardware support for system monitor depends on the HW manufacturer and the OS.  
+Check [this compatibility page](https://github.com/mathoudebine/turing-smart-screen-python/wiki/System-monitor-%3A-hardware-support) to see if your hardware should be supported or not.  
 
 ##  [Linux] Cannot open serial port: permission error
 - **Symptoms**: When running the program the following error appears:  
