@@ -6,7 +6,7 @@ Try to get error logs from the program:
 
 When you have located your error from the logs, search it on this page or in the [existing issues](https://github.com/mathoudebine/turing-smart-screen-python/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 
-##  [All OS] My CPU / GPU / ... is missing some data
+##  [All OS] My CPU / GPU / other hardware is not displayed / some data are missing
 
 Computer hardware support for system monitor depends on the HW manufacturer and the OS.  
 Check [this compatibility page](https://github.com/mathoudebine/turing-smart-screen-python/wiki/System-monitor-%3A-hardware-support) to see if your hardware should be supported or not.  
