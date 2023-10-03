@@ -67,11 +67,6 @@ author: "@johndoe"
 
 This entry is not mandatory.
 
-```yaml
-author: "@mathoudebine"
-```
-
-
 ### `display` entry
 The `display` entry defines the display specific configuration for this theme:
 * orientation
