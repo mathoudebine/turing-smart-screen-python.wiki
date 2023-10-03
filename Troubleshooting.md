@@ -80,3 +80,10 @@ python3 -m pip install pyamdgpuinfo
 - **Cause**: [USB support on Raspberry Pi models that use BCM2835/6/7 differs from the level of support found on PC hardware.](https://forums.raspberrypi.com/viewtopic.php?t=53832) On these machines the USB bus speed should be forced to USB1.1 because smart screens usually embed a USB1.1 controller.
 - **Fix**: Add a new line `dwc_otg.speed=1` to the `/boot/cmdline.txt` text file and reboot.
 - **Limitations**: Ethernet will be much slower with this option enabled (~7 Mbit/s)
+
+## [All platforms] Part of old value still displayed after refresh ("ghosting")
+<img src="https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/212f8510-df08-4303-b397-5a8eea4094c3" width="50%" height="50%"/>
+  
+- **Symptoms**: after the value has been refreshed, if the size of the displayed string has changed, part of the previous value is still displayed
+- **Cause**: for System Monitor custom sensors or when using this project in your own code, when displaying a new value, the old one is not erased before. If your new value is shorter in size than the previous one, then it will not completely erase it.
+- **Fix**: you need to define a default size for your string, so that extra empty characters are added to always erase the previous value. See https://github.com/mathoudebine/turing-smart-screen-python/discussions/110
