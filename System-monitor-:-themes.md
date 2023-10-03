@@ -53,6 +53,25 @@ The file is structured in several entries.
 Some theme files may not contain all entries if they do not use them.  
 For an exemple, see `theme_example.yaml` file that contains all metrics in it.  
 
+### `author` entry
+The `author` entry defines theme author name as a string:  
+```yaml
+author: "John Doe"
+```
+  
+This name will be displayed below the theme preview in the Configuration Wizard.  
+If the author name starts with `@` it will be displayed as a hyperlink to the author's GitHub profile.  
+```yaml
+author: "@johndoe"
+```
+
+This entry is not mandatory.
+
+```yaml
+author: "@mathoudebine"
+```
+
+
 ### `display` entry
 The `display` entry defines the display specific configuration for this theme:
 * orientation
