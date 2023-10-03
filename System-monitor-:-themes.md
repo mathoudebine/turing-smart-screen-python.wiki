@@ -221,3 +221,55 @@ Customization options:
         # BACKGROUND_IMAGE: background.png
 ```
 
+### Add `CUSTOM` stats to a theme
+
+While this projects aims to include most used hardware sensor stats available for theming, you may want to add your own custom data (unsupported hardware sensors, sound from music players, web API data...) and display them on themes next to other sensors.
+
+This is possible and is made in 2 steps: first you need to develop your Python code to gather your custom data to display, then you need to specify in your theme how and where to display these custom data.
+
+### Write Python code to get custom data
+
+A Python custom data class must be implemented in [library/sensors/sensors_custom.py](https://github.com/mathoudebine/turing-smart-screen-python/blob/main/library/sensors/sensors_custom.py), inherit the `CustomDataSource` abstract class and implement its 2 methods `as_numeric()`and `as_string()`.  
+
+Your class can offer numeric and/or string data:  
+* Numeric value from `as_numeric()` function will be used for graph and radial progress bars. If there is no numeric value to return, keep `as_numeric()` empty, but it won't be possible to display graph or radial bars on a theme from this class.  
+* Text value from `as_string()` function will be used for text display and radial progress bar inner text. If `as_string()` function is empty, the numeric value from `as_numeric()` will be used as string without formatting.  
+
+You will find in [library/sensors/sensors_custom.py](https://github.com/mathoudebine/turing-smart-screen-python/blob/main/library/sensors/sensors_custom.py) two examples already implemented with comments to help you get started:  
+* class `ExampleCustomNumericData` is a custom data class that returns a numeric value, and a string which contains the same numeric value but formatted with a unit.
+* class `ExampleCustomTextOnlyData` is a custom data class that that only has text values. This class can display only text on themes, it won't be possible to display graph or radial bars.
+
+There is no limitation on how much custom data source classes can be added.  
+Feel free to add as many classes as you like. **They need to have a unique class name.**  
+
+### Display custom data on a theme
+
+To display these custom data sources to a theme, they must be added to a new `CUSTOM:` field in the `STATS:`section from the `theme.yaml` file of the theme.
+**The name of the class in `theme.yaml` must be an exact match to the class name in `sensors_custom.py`**
+
+Here is an example for the `ExampleCustomNumericData` class listed previously. Because this class has numeric values, it can be displayed as text, as graph progress bar and/or as radial progress bar:
+
+```yaml
+STATS:
+  # All custom sensor classes are listed under CUSTOM
+  CUSTOM:
+    # For now the refresh interval (in seconds) is the same for all custom data classes
+    INTERVAL: 3
+    # The name of the class must be an exact match to the class name in sensors_custom.py
+    ExampleCustomNumericData:
+      # There are 3 ways of displaying a custom sensor containing numeric values: as text, as graph progress bar, as radial progress bar
+      GRAPH:
+        SHOW: True
+        X: 50
+        Y: 150
+        WIDTH: 180
+        HEIGHT: 30
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        BAR_COLOR: 255, 135, 0
+        BAR_OUTLINE: True
+        # BACKGROUND_COLOR: 0, 0, 0
+        BACKGROUND_IMAGE: background.png
+```
+
+A theme has been developed to match example classes from `sensors_custom.py` : check [res/themes/CustomDataExample/theme.yaml](https://github.com/mathoudebine/turing-smart-screen-python/blob/main/res/themes/CustomDataExample/theme.yaml)
