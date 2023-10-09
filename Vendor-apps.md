@@ -41,8 +41,11 @@ If the program starts in Chinese language, here is how to change the language:
 
 The program is called `UsbPCMonitor.exe` or `UsbPCDisplay.exe`    
 Latest version 2.1.4 can be downloaded here:  
-https://www.adrive.com/public/rpZfpm/0128200%20USBPCMonitorENG_2_1_4.rar  
+https://www.adrive.com/public/KuffE2/USBPCMonitorENG_2_2_5.zip  
 https://drive.google.com/file/d/1E5UaRpRA716LKRF9FLgUFMnYGwYYXV6w/view?usp=sharing  
+
+Older version 2.1.4 can be downloaded here:  
+https://www.adrive.com/public/rpZfpm/0128200%20USBPCMonitorENG_2_1_4.rar  
 
 ## Kipye Qiye - vendor app
 
