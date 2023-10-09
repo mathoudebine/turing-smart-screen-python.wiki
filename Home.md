@@ -16,6 +16,6 @@ There are 2 possible uses of this project Python code:
 
 ## Other resources
 ### [[Troubleshooting|troubleshooting]]  
-[[Hardware revisions|Hardware-revisions]]  
+[[Smart screen models|Hardware-revisions]]  
 [[Original vendor apps|Vendor-apps]]  
 [[Simulated display|Simulated-display]]
