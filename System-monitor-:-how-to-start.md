@@ -4,8 +4,7 @@ Note: If you have a **Raspberry Pi 0/1/2/3** you may need to [follow this proced
 If you encounter any issue following this procedure, check the [**Troubleshooting page**](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting). Most common issues are listed here.
 
 ### 1. Install Python 3.x  
-Download and install 3.x (min. 3.8 - **max 3.11**) for your OS: https://www.python.org/downloads/  
-**Do not use Python 3.12 for now, it is not compatible**  
+Download and install Python 3.x for your OS: https://www.python.org/downloads/  
 For Linux OS, you also need to install the Python Tk library: [see here](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting#all-os-tkinter-dependency-not-installed)
 
 ### 2. Download this project
