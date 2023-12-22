@@ -68,9 +68,9 @@ python3 -m pip install pyamdgpuinfo
     * **For Windows:** During Python3 installation you must have `tcl/tk` option checked:  
     ![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/3f7ec074-8ba9-4d96-b4e6-346bdf128593)
     * **For macOS:** if you installed Python from Homebrew: `brew install python-tk`
-    * **For Linux Debian:** `sudo apt install python3-tk`
-    * **For Linux Fedora:** `sudo dnf install python3-tkinter`
-    * **For Arch Linux / Manjaro**: install `tk` package with `pacman`
+    * **For Linux Debian:** `sudo apt install python3-tk python3-pil.imagetk`
+    * **For Linux Fedora:** `sudo dnf install python3-tkinter python3-pillow-tk`
+    * **For Arch Linux / Manjaro**: install `tk` and `python-pillow` packages with `pacman`
     * **For other OS:** search the web for `install python3 tkinter for (your OS)`
 
 ## [Linux] No tray icon in GNOME desktop environment
