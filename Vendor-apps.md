@@ -66,8 +66,17 @@ Direct link: http://29077880.s21d.faiusrd.com/0/ABUIABBPGAAg_r_gnAYo3tylsAQ.zip?
 
 The program is called `PC_monitor.exe` but the window is named `GUITION Smart screen`  
 It is packaged in a rar file named `PC_monitor.rar`  
-Latest (?) version V1.0.9 can be downloaded here:  
+Latest version V1.0.9 can be downloaded here:  
 http://pan.jczn1688.com/directlink/1/PC_monitor/PC_monitor.rar
+
+## Waveshare PC Monitor - vendor app
+
+<img src="https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/f2415768-3db9-420b-b480-07cccfeda6ac" width="700"/> 
+
+The program is called `PCMonitor_V2.17.exe`  
+It is packaged in a zip file named `PCMonitor_V2.17-2.zip`  
+Latest version V2.17 can be downloaded here:  
+https://drive.google.com/drive/folders/1RcIRhXgSvWnDfxd_6C1stADxsDkzXYqi?usp=sharing
 
 ## Other resources
 [Backgrounds for theme creation](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/Wall.rar)  
