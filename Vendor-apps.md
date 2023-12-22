@@ -71,7 +71,7 @@ http://pan.jczn1688.com/directlink/1/PC_monitor/PC_monitor.rar
 
 ## Waveshare PC Monitor - vendor app
 
-<img src="https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/f2415768-3db9-420b-b480-07cccfeda6ac" width="700"/> 
+<img src="https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/f2415768-3db9-420b-b480-07cccfeda6ac" width="800"/> 
 
 The program is called `PCMonitor_V2.17.exe`  
 It is packaged in a zip file named `PCMonitor_V2.17-2.zip`  
