@@ -92,7 +92,7 @@ python3 -m pip install pyamdgpuinfo
 - **Fix**: you need to define a default size for your string, so that extra empty characters are added to always erase the previous value. See https://github.com/mathoudebine/turing-smart-screen-python/discussions/110
 
 ## [Linux] OSError: [Errno 30] Read-only file system
-- **Symptoms**: when starting System Monitor program at boot using systemd service file from https://github.com/mathoudebine/turing-smart-screen-python/blob/main/tools/turing-smart-screen-python.service the program does not start and the following error appears in the ` log.log` file:
+- **Symptoms**: when starting System Monitor program at boot using systemd service file from https://github.com/mathoudebine/turing-smart-screen-python/blob/main/tools/turing-smart-screen-python.service the program does not start and the following error appears in the `log.log` file:
 ```
 Started Turing Smart Screen.
  python3[10610]: Traceback (most recent call last):
