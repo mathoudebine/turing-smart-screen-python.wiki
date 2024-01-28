@@ -90,3 +90,29 @@ python3 -m pip install pyamdgpuinfo
 - **Symptoms**: after the value has been refreshed, if the size of the displayed string has changed, part of the previous value is still displayed
 - **Cause**: for System Monitor custom sensors or when using this project in your own code, when displaying a new value, the old one is not erased before. If your new value is shorter in size than the previous one, then it will not completely erase it.
 - **Fix**: you need to define a default size for your string, so that extra empty characters are added to always erase the previous value. See https://github.com/mathoudebine/turing-smart-screen-python/discussions/110
+
+## [Linux] OSError: [Errno 30] Read-only file system
+- **Symptoms**: when starting System Monitor program at boot using systemd service file from https://github.com/mathoudebine/turing-smart-screen-python/blob/main/tools/turing-smart-screen-python.service the program does not start and the following error appears in the ` log.log` file:
+```
+Started Turing Smart Screen.
+ python3[10610]: Traceback (most recent call last):
+ python3[10610]:   File "/home/user/Downloads/turing-smart-screen-python/main.py", line 63, in <module>
+ python3[10610]:     from library.log import logger
+ python3[10610]:   File "/home/user/Downloads/turing-smart-screen-python/library/log.py", line 30, in <module>
+ python3[10610]:     RotatingFileHandler("log.log", maxBytes=1000000, backupCount=0),  # Log in textfile max 1MB
+ python3[10610]:   File "/usr/lib/python3.10/logging/handlers.py", line 155, in __init__
+ python3[10610]:     BaseRotatingHandler.__init__(self, filename, mode, encoding=encoding,
+ python3[10610]:   File "/usr/lib/python3.10/logging/handlers.py", line 58, in __init__
+ python3[10610]:     logging.FileHandler.__init__(self, filename, mode=mode, 
+ python3[10610]:   File "/usr/lib/python3.10/logging/__init__.py", line 1169, in __init__
+ python3[10610]:     StreamHandler.__init__(self, self._open())
+ python3[10610]:   File "/usr/lib/python3.10/logging/__init__.py", line 1201, in _open
+ python3[10610]:     return open_func(self.baseFilename, self.mode,
+ python3[10610]: OSError: [Errno 30] Read-only file system: '/home/user/Downloads/turing-smart-screen-python/log.log'
+ systemd[1]: turing-smart-screen-python.service: Main process exited, code=exited, status=1/FAILURE
+ systemd[1]: turing-smart-screen-python.service: Failed with result 'exit-code'.
+ systemd[1]: turing-smart-screen-python.service: Scheduled restart job, restart counter is at 1.
+ systemd[1]: Stopped Turing Smart Screen.
+```
+- **Cause**: the service file provided comes with additional securities `ProtectSystem=full` and `ProtectHome=read-only` that forbid System Monitor program to access sensitive system/user data. If you are running the program for your home directory or a restricted system directory, it will not be able to run properly.
+- **Fix**: move the program directory to `/opt/`, or disable security options from the systemd service file
