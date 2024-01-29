@@ -124,3 +124,4 @@ Started Turing Smart Screen.
 - **Fix**: It is NOT recommended to delete the file `inpoutx64.sys` because it may still be used by some other software, it could create blue screens. You can try to delete these 2 registry keys (please make a backup first):
 > * Computer\HKEY_LOCAL_MACHINE\SYSTEM\ControlSet001\Services\inpoutx64
 > * Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\inpoutx64
+If it still does not work after a reboot, then you need to select "Python libraries" as "Hardware monitoring" instead of "LibreHardwareMonitor", but it has less hardware sensors.
