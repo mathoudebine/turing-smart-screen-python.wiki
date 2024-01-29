@@ -116,3 +116,11 @@ Started Turing Smart Screen.
 ```
 - **Cause**: the service file provided comes with additional securities `ProtectSystem=full` and `ProtectHome=read-only` that forbid System Monitor program to access sensitive system/user data. If you are running the program for your home directory or a restricted system directory, it will not be able to run properly.
 - **Fix**: move the program directory to `/opt/`, or disable security options from the systemd service file
+
+## [Windows] Riot Vanguard blocks the program `inpoutx64.sys`
+![219655589-9d4c37e5-102b-4661-a230-6e5120a3f9d7](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/9b119825-e397-483d-9518-7b42c4c68353)
+- **Symptoms**: when starting System Monitor, a Riot Vanguard pop-up shows up warning about the file `inpoutx64.sys` blocked from loading
+- **Cause**: The file `inpoutx64.sys` is not related to System Monitor. It is an old driver that is vulnerable and can be used insecurely, that's why it is blacklisted by Vanguard. It is installed on your computer by some software like Asus OCT, Gigabyte, OpenRGB, Logitech GHub... it is used for fan speeds or RGB leds on some hardware. Once it has been installed on your system, LibreHardwareMonitor library will try to use it to access some hardware sensors, and it will get blocked by Vanguard.
+- **Fix**: It is NOT recommended to delete the file `inpoutx64.sys` because it may still be used by some other software, it could create blue screens. You can try to delete these 2 registry keys (please make a backup first):
+> * Computer\HKEY_LOCAL_MACHINE\SYSTEM\ControlSet001\Services\inpoutx64
+> * Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\inpoutx64
