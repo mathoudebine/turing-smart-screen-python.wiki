@@ -75,7 +75,11 @@ If you have any trouble or the program does not start at boot, check the `log.lo
 
 #### b. Linux OS with systemd (Ubuntu, Debian...)
 A systemd configuration file is provided for this project in the `tools/` sub-folder.  
-Copy/move the `turing-smart-screen` folder to `/opt/` (or to use another folder, edit the service file line starting with WorkingDirectory=)  
+  
+First, copy/move the `turing-smart-screen` folder to `/opt/` (or to use another folder, update `tools/turing-smart-screen-python.service` with your new `WorkingDirectory=`)  
+
+**Note: if the `turing-smart-screen` folder is in your home directory, you need to edit `tools/turing-smart-screen-python.service` and remove the line `ProtectHome=read-only` otherwise you will have errors like `OSError: [Errno 30] Read-only file system`**  
+
 Install the systemd service by copying the provided configuration file using the command below.  
 
 ```bash
