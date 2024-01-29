@@ -96,3 +96,4 @@ systemctl start turing-smart-screen-python.service
 ```
 
 This service will now automatically run the python script on boot.
+If you have any trouble or the program does not start at boot, check the `log.log` file in the program folder and the [Troubleshooting page](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting).
