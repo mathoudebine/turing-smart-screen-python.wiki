@@ -9,7 +9,7 @@ There are 2 possible uses of this project Python code:
 ## System monitor
 **[[How to start|System-monitor-:-how-to-start]]**  
 [[Computer hardware compatibility|System-monitor-:-hardware-support]]  
-[[Themes: create & edit|System-monitor-:-themes]]
+[[Themes: create & edit, add custom sensors|System-monitor-:-themes]]
 
 ## Integrate in your project
 [[Control the display from your own Python code|Control-screen-from-your-own-code]]
