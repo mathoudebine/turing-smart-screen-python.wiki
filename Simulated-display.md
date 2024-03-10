@@ -1,13 +1,17 @@
-If you do not have a Turing LCD for now, or do not want to use it at some point, you can always use the "simulated LCD" mode included with this project.   
-The "simulated LCD" mode works for System Monitor and standalone code.  
+If you do not have a Turing LCD for now, or do not want to use it at some point, you can always use the "simulated display" mode included with this project.   
+The "simulated display" mode works for System Monitor and standalone code.  
 
 When enabled, all bitmaps will be written to a file on the filesystem instead of being sent to a real display.  
 This allow to save screen captures, and to easily test themes during creation.  
 
-## Enable the "Simulated LCD" mode for System Monitor
-In `config.yaml` change `REVISION` to `REVISION: SIMU` then start the program.  
+## Enable the "Simulated display" mode for System Monitor
+From the Configuration UI, select ` Simulated screen` as Smart screen model.  
+Don't forget to select the size of your simulated display, to get related themes.
+When it's done, click on `Save and run` button.
 
-## Enable the "Simulated LCD" mode for standalone code
+You can also edit manually `config.yaml` and change `REVISION` to `REVISION: SIMU` then start the program.  
+
+## Enable the "Simulated display" mode for standalone code
 ```python
 from library.lcd_simulated import LcdSimulated
 
