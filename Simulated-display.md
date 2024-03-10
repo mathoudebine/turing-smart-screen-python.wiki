@@ -5,8 +5,9 @@ When enabled, all bitmaps will be written to a file on the filesystem instead of
 This allow to save screen captures, and to easily test themes during creation.  
 
 ## Enable the "Simulated display" mode for System Monitor
-From the Configuration UI, select ` Simulated screen` as Smart screen model.  
-Don't forget to select the size of your simulated display, to get related themes.
+From the Configuration UI, select `Simulated screen` as Smart screen model.  
+Don't forget to also select the size of your simulated display, to get related themes.
+![Capture d’écran_2024-03-10_21-21-21](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/984e2cf9-7395-454b-afa9-d1d4f14a2e7a)
 When it's done, click on `Save and run` button.
 
 You can also edit manually `config.yaml` and change `REVISION` to `REVISION: SIMU` then start the program.  
