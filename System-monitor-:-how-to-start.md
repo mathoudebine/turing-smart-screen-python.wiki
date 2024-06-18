@@ -80,7 +80,9 @@ First, copy/move the `turing-smart-screen` folder to `/opt/` (or to use another 
 
 **Note: if the `turing-smart-screen` folder is in your home directory, you need to edit `tools/turing-smart-screen-python.service` and remove the line `ProtectHome=read-only` otherwise you will have errors like `OSError: [Errno 30] Read-only file system`**  
 
-Install the systemd service by copying the provided configuration file using the command below.  
+Edit the systemd service file in `tools/turing-smart-screen-python.service` and replace `User=YOUR_USERNAME_HERE`
+
+Install the systemd service by copying the configuration file using the command below.  
 
 ```bash
 # Note: you may need to run this command as root / with sudo
