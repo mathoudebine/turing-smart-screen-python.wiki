@@ -144,7 +144,10 @@ static_images:
 ```
 
 ### `STATS` entry
-The `STATS` entry defines the computer HW sensors & metrics that are displayed on screen by the theme:
+The `STATS` entry defines the computer HW sensors & metrics that are displayed on screen by the theme.
+
+#### Available hardware sensors & metrics
+
 * CPU:
   * usage (%)
   * frequency (GHz)
@@ -174,13 +177,30 @@ The `STATS` entry defines the computer HW sensors & metrics that are displayed o
 Some files may not have all metrics if the theme does not use it.
 For an exemple, see `theme_example.yaml` file that contains all metrics in it.
 
+#### Refresh rate
+
 Every metric has an `INTERVAL` parameter in seconds between two redraw of the value.  
 Longer intervals lower CPU usage, but cause data to be refreshed more slowly on screen.  
 Small values will display near real time data on screen, but may cause significant CPU usage or fill the asynchronous request queue if requests are added faster than they are processed by display.  
 
-2 types of metrics exist:
-* `GRAPH` metrics
-* `TEXT` metrics
+#### Graphical components
+
+Sensors can be displayed using several components:
+* `TEXT`: a label to display current value as text with its unit
+
+![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/247106cc-1ed1-4cb2-a710-ad489307ae86)
+
+* `GRAPH`: an horizontal bar graph to display current value on a min/max scale
+
+![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/d9b83e5b-60a5-405e-89a9-2fd19d4c6e6d)
+
+* `RADIAL`: a radial bar graph to display current value on a min/max scale, and text value in the center
+
+![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/45483bbe-2d23-424a-8b97-aaad08006bea)
+
+* `LINE_GRAPH`: a line graph to display current and previous values
+
+![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/7a01ad34-0508-4195-9a6d-a29d36e91e16)
 
 #### `GRAPH` metrics
 
