@@ -146,7 +146,7 @@ static_images:
 ### `STATS` entry
 The `STATS` entry defines the computer HW sensors & metrics that are displayed on screen by the theme.
 
-#### Available hardware sensors & metrics
+#### HW sensors
 
 * CPU:
   * usage (%)
@@ -202,9 +202,12 @@ Sensors can be displayed using several components:
 
 ![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/7a01ad34-0508-4195-9a6d-a29d36e91e16)
 
+Sensors with numeric values (frequency, % usage, temperature...) can be displayed using all the components above.
+Sensors with static values (min / max memory available, disk size...) can only displayed with the `TEXT` component.
+
 #### `GRAPH` metrics
 
-`GRAPH` metrics are displayed as horizontal progress bars.  
+`GRAPH` metrics are displayed as horizontal bar graph.  
 Customization options:
 * `BAR_COLOR` RGB color for the filled part of the bar.  
 * `BACKGROUND_COLOR` RGB color for the empty part of the bar. For progress bars to have a transparent background, you must provide the path to the image you used as background picture in `BACKGROUND_IMAGE` instead. 
