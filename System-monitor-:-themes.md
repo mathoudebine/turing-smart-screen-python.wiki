@@ -173,6 +173,7 @@ The `STATS` entry defines the computer HW sensors & metrics that are displayed o
     * upload/download speed (automatic unit : B/s, M/s...)
     * uploaded/downloaded data (automatic unit: B, M, G...)
 * DATE/TIME
+* CUSTOM sensors from Python code - see below
 
 Some files may not have all metrics if the theme does not use it.
 For an exemple, see `theme_example.yaml` file that contains all metrics in it.
@@ -190,7 +191,7 @@ Sensors can be displayed using several components:
 
 ![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/247106cc-1ed1-4cb2-a710-ad489307ae86)
 
-* `GRAPH`: an horizontal bar graph to display current value on a min/max scale
+* `GRAPH`: a horizontal bar graph to display current value on a min/max scale
 
 ![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/d9b83e5b-60a5-405e-89a9-2fd19d4c6e6d)
 
@@ -202,17 +203,50 @@ Sensors can be displayed using several components:
 
 ![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/7a01ad34-0508-4195-9a6d-a29d36e91e16)
 
-Sensors with numeric values (frequency, % usage, temperature...) can be displayed using all the components above.
-Sensors with static values (min / max memory available, disk size...) can only displayed with the `TEXT` component.
+Sensors with numeric values (frequency, % usage, temperature...) can be displayed using all the components above.  
+Sensors with static values (min / max memory available, disk size...) can only displayed with the `TEXT` component.  
 
-#### `GRAPH` metrics
+#### `TEXT` component
 
-`GRAPH` metrics are displayed as horizontal bar graph.  
+`TEXT` is displayed as a horizontal text label.  
+Customization options:
+* `FONT` font .ttf filename (fetched from res/fonts/ folder).   
+* `BACKGROUND_COLOR` RGB color for the empty part of the bar. For progress bars to have a transparent background, you must provide the path to the image you used as background picture in `BACKGROUND_IMAGE` instead.  
+* `ALIGN` to align the text to the `left`, `center` or `right`, useful if you specify a static `WIDTH`
+* `ANCHOR` determines the alignment of text relative to the X and Y parameters, check https://pillow.readthedocs.io/en/stable/handbook/text-anchors.html
+
+⚠ Text sensors may vary in size and create "ghosting" effects where old values are not properly erased by new values.  
+To avoid this use one of these 2 methods (or both):  
+* use a monospaced font (fonts with "mono" in name, see res/fonts/ for available fonts)  
+* force a static `WIDTH` / `HEIGHT` for the text field. Be sure to have enough space for the longest value that can be displayed (e.g. "100%" for a percentage)  
+
+```yaml
+  CPU:
+    PERCENTAGE:
+      TEXT:
+        SHOW: False
+        SHOW_UNIT: True
+        X: 100
+        Y: 20
+        # WIDTH: 200   # Uncomment to force a static width
+        # HEIGHT: 50   # Uncomment to force static height
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 20
+        FONT_COLOR: 255, 255, 255
+        # BACKGROUND_COLOR: 0, 0, 0
+        BACKGROUND_IMAGE: background.png
+        ALIGN: left  # left / center / right
+        ANCHOR: lt   # Check https://pillow.readthedocs.io/en/stable/handbook/text-anchors.html
+```
+
+#### `GRAPH` component
+
+`GRAPH` is displayed as horizontal bar graph.  
 Customization options:
 * `BAR_COLOR` RGB color for the filled part of the bar.  
-* `BACKGROUND_COLOR` RGB color for the empty part of the bar. For progress bars to have a transparent background, you must provide the path to the image you used as background picture in `BACKGROUND_IMAGE` instead. 
+* `BACKGROUND_COLOR` RGB color for the empty part of the bar. For bar graphs to have a transparent background, you must provide the path to the image you used as background picture in `BACKGROUND_IMAGE` instead.  
 * `BAR_OUTLINE` Whether to show outline or not. The outline will have the same color as the bar.  
-* `MIN_VALUE` and `MAX_VALUE` must generally not be edited, they are set to [0,100] because they display usages values (%).  
+* `MIN_VALUE` and `MAX_VALUE` must match the sensor data e.g. [0,100] for usages sensor in %.  
 
 ```yaml
   DISK:
@@ -231,29 +265,6 @@ Customization options:
         # BACKGROUND_IMAGE: background.png
 ```
 
-#### `TEXT` metrics
-
-`TEXT` metrics are displayed as horizontal texts.  
-Customization options:
-* `FONT` font .ttf filename (fetched from res/fonts/ folder).   
-* `BACKGROUND_COLOR` RGB color for the empty part of the bar. For progress bars to have a transparent background, you must provide the path to the image you used as background picture in `BACKGROUND_IMAGE` instead.  
-
-| ⚠ Use a monospace font, otherwise text size may vary and cause old values to not be erased properly by new values |
-|--------------------------------------------------------------------------------------------------------------------|
-
-```yaml
-  CPU:
-    PERCENTAGE:
-      TEXT:
-        SHOW: True
-        X: 250
-        Y: 13
-        FONT: jetbrains-mono/JetBrainsMono-Bold.ttf
-        FONT_SIZE: 23
-        FONT_COLOR: 255, 255, 255
-        BACKGROUND_COLOR: 132, 154, 165
-        # BACKGROUND_IMAGE: background.png
-```
 
 ### Add `CUSTOM` stats to a theme
 
