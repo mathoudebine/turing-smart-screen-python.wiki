@@ -76,11 +76,14 @@ The `display` entry defines the display specific configuration for this theme:
 
 ```yaml
 display:
+  # Specify the display size in inch for this theme: 3.5" (default) or 5"
+  DISPLAY_SIZE: 3.5"
+
   # Specify the display orientation for this theme: portrait, landscape, reverse_portrait, reverse_landscape
   DISPLAY_ORIENTATION: portrait
 
-  # Backplate RGB LED color (for HW revision 'flagship' devices only)
-  DISPLAY_RGB_LED: [0, 0, 255]
+  # Backplate RGB LED color (for HW revision 'flagship' devices only), set one that match your theme dominant color
+  DISPLAY_RGB_LED: 0, 0, 255
 ```
 
 ### `static_images` entry
@@ -125,6 +128,8 @@ static_images:
     FONT_COLOR: 255, 255, 255
     BACKGROUND_COLOR: 132, 154, 165
     # BACKGROUND_IMAGE: background.png
+    ALIGN: left
+    ANCHOR: lt
   TRANSPARENT_TEXT:
     TEXT: "MyText"
     X: 200
@@ -134,26 +139,32 @@ static_images:
     FONT_COLOR: 255, 255, 255
     # BACKGROUND_COLOR: 132, 154, 165
     BACKGROUND_IMAGE: background.png
+    ALIGN: right
+    ANCHOR: lt
 ```
 
 ### `STATS` entry
 The `STATS` entry defines the computer HW sensors & metrics that are displayed on screen by the theme:
 * CPU:
-  * usage as text (%) and graph
-  * frequency as text (GHz)
-  * average loads in the latest 1/5/15 minutes as text (%)
-  * temperature as text (°C)
+  * usage (%)
+  * frequency (GHz)
+  * average loads in the latest 1/5/15 minutes (%)
+  * temperature (°C)
+  * fan speed (RPM)
 * GPU:
-  * usage as text (%) and graph
-  * GPU memory usage as text (%) and graph
-  * temperature as text (°C)
+  * usage (%)
+  * GPU memory usage (% and Mb)
+  * temperature (°C)
+  * FPS
+  * fan speed (RPM)
+  * frequency (GHz)
 * MEMORY:
-  * Swap usage as graph
-  * (virtual) usage as text (% and Mb) and graph
+  * Swap usage (%)
+  * (virtual) usage (% and Mb)
 * DISK:
-  * usage as text (Gb) and graph
-  * total size as text (Gb)
-  * free space as text (Gb)
+  * usage (% and Gb)
+  * total size (Gb)
+  * free space (Gb)
 * NETWORK:
   * for the two network interfaces (WLO and ETH):
     * upload/download speed (automatic unit : B/s, M/s...)
