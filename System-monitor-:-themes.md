@@ -206,17 +206,19 @@ Sensors can be displayed using several components:
 Sensors with numeric values (frequency, % usage, temperature...) can be displayed using all the components above.  
 Sensors with static values (min / max memory available, disk size...) can only displayed with the `TEXT` component.  
 
-#### `TEXT` component
+##### `TEXT` component
 
 `TEXT` is displayed as a horizontal text label.  
+Label width and height are calculated automatically based on the content.  
+
 Customization options:
 * `FONT` font .ttf filename (fetched from res/fonts/ folder).   
-* `BACKGROUND_COLOR` RGB color for the empty part of the bar. For progress bars to have a transparent background, you must provide the path to the image you used as background picture in `BACKGROUND_IMAGE` instead.  
+* `BACKGROUND_COLOR` RGB color for the empty part of the label behind the text. For a transparent background, provide the path to the image used as background picture in `BACKGROUND_IMAGE` instead.  
 * `ALIGN` to align the text to the `left`, `center` or `right`, useful if you specify a static `WIDTH`
 * `ANCHOR` determines the alignment of text relative to the X and Y parameters, check https://pillow.readthedocs.io/en/stable/handbook/text-anchors.html
 
 ⚠ Text sensors may vary in size and create "ghosting" effects where old values are not properly erased by new values.  
-To avoid this use one of these 2 methods (or both):  
+To avoid this, use one of these 2 methods (or both):  
 * use a monospaced font (fonts with "mono" in name, see res/fonts/ for available fonts)  
 * force a static `WIDTH` / `HEIGHT` for the text field. Be sure to have enough space for the longest value that can be displayed (e.g. "100%" for a percentage)  
 
@@ -239,12 +241,13 @@ To avoid this use one of these 2 methods (or both):
         ANCHOR: lt   # Check https://pillow.readthedocs.io/en/stable/handbook/text-anchors.html
 ```
 
-#### `GRAPH` component
+##### `GRAPH` component
 
 `GRAPH` is displayed as horizontal bar graph.  
+
 Customization options:
 * `BAR_COLOR` RGB color for the filled part of the bar.  
-* `BACKGROUND_COLOR` RGB color for the empty part of the bar. For bar graphs to have a transparent background, you must provide the path to the image you used as background picture in `BACKGROUND_IMAGE` instead.  
+* `BACKGROUND_COLOR` RGB color for the empty part of the bar. For a transparent background, provide the path to the image used as background picture in `BACKGROUND_IMAGE` instead.  
 * `BAR_OUTLINE` Whether to show outline or not. The outline will have the same color as the bar.  
 * `MIN_VALUE` and `MAX_VALUE` must match the sensor data e.g. [0,100] for usages sensor in %.  
 
@@ -261,12 +264,79 @@ Customization options:
         MAX_VALUE: 100
         BAR_COLOR: 0, 0, 255
         BAR_OUTLINE: False
-        BACKGROUND_COLOR: 0, 0, 0
-        # BACKGROUND_IMAGE: background.png
+        # BACKGROUND_COLOR: 0, 0, 0
+        BACKGROUND_IMAGE: background.png
 ```
 
+##### `RADIAL` component
 
-### Add `CUSTOM` stats to a theme
+`RADIAL` is displayed as a radial bar graph with/without text inside.
+
+It combines customization options from both `TEXT` and `GRAPH` components.
+
+⚠ If `SHOW_TEXT: True`, sensor text value may vary in size and create "ghosting" effects where old values are not properly erased by new values.  
+To avoid this use a monospaced font (fonts with "mono" in name, see res/fonts/ for available fonts).  
+
+```yaml
+  CPU:
+    PERCENTAGE:
+      RADIAL:
+        SHOW: False
+        X: 100
+        Y: 110
+        RADIUS: 40
+        WIDTH: 10
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        ANGLE_START: 120
+        ANGLE_END: 60
+        ANGLE_STEPS: 20
+        ANGLE_SEP: 5
+        CLOCKWISE: True
+        BAR_COLOR: 0, 255, 0
+        SHOW_TEXT: True
+        SHOW_UNIT: True
+        FONT: roboto-mono/RobotoMono-Bold.ttf
+        FONT_SIZE: 13
+        FONT_COLOR: 200, 200, 200
+        # BACKGROUND_COLOR: 0, 0, 0
+        BACKGROUND_IMAGE: background.png
+```
+
+##### `LINE_GRAPH` component
+
+`LINE_GRAPH` can display current and previous values of a sensor.
+
+Customization options:
+* `HISTORY_SIZE` number of previous data to keep in memory and display on the graph.  
+* `AUTOSCALE` ignore `MIN_VALUE` / `MAX_VALUE` and adapt graph scale to lowest / highest value in history.
+* `LINE_COLOR` & `LINE_WIDTH` 
+* `AXIS` whether to display X & Y axis, or just the line wiht the values
+* `AXIS_COLOR` if not specified, defaults to `LINE_COLOR`
+* `BACKGROUND_COLOR` RGB color for the empty part of the graph. For a transparent background, provide the path to the image used as background picture in `BACKGROUND_IMAGE` instead.  
+
+```yaml
+  CPU:
+    PERCENTAGE:
+      LINE_GRAPH:
+        SHOW: False
+        X: 300
+        Y: 220
+        WIDTH: 133
+        HEIGHT: 70
+        MIN_VALUE: 0
+        MAX_VALUE: 100
+        HISTORY_SIZE: 10
+        AUTOSCALE: False
+        LINE_COLOR: 61, 184, 225
+        LINE_WIDTH: 2
+        AXIS: True
+        AXIS_COLOR: 255, 135, 0
+        # BACKGROUND_COLOR: 0, 0, 0
+        BACKGROUND_IMAGE: background.png
+```
+
+### Add `CUSTOM` data to a theme
 
 While this projects aims to include most used hardware sensor stats available for theming, you may want to add your own custom data (unsupported hardware sensors, sound from music players, web API data...) and display them on themes next to other sensors.
 
