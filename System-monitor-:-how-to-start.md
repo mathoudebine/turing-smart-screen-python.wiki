@@ -3,28 +3,27 @@ Note: If you have a **Raspberry Pi 0/1/2/3** you may need to [follow this proced
 
 If you encounter any issue following this procedure, check the [**Troubleshooting page**](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting). Most common issues are listed here.
 
-### 1. Install Python 3.x  
+### 1. Install Python 3.x and Git 
 Download and install Python 3.x for your OS: https://www.python.org/downloads/  
 For Linux OS, you also need to install the Python Tk library: [see here](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting#all-os-tkinter-dependency-not-installed)
 
-### 2. Download this project
-You can download a specific release from the [Releases sections](https://github.com/mathoudebine/turing-smart-screen-python/releases)  
-Click on a release then download "Source code" archive below.  
-If you want a more up-to-date version, you can clone the repository with Git.  
-
-### 3. Install Git
 Git is a software used to download open-source projects from public repositories. It will be used here to download some Python dependencies like [this fork of GPUtil](https://github.com/mathoudebine/gputil) that I'm maintaining because its author has stopped supporting it.
 
 - Linux platforms: install `git` package from your Package Manager (apt, pacman...)
 - Windows platforms: download Git software [from here](https://git-scm.com/download/win) and install it with default options.
 - MacOS platforms: [follow instructions here](https://git-scm.com/download/mac)
 
-### 4. Install Python dependencies
+### 2. Download this project
+You can download a specific release from the [Releases sections](https://github.com/mathoudebine/turing-smart-screen-python/releases)  
+Click on a release then download "Source code" archive below.  
+If you want a more up-to-date version, you can clone the repository with Git.  
+
+### 3. Install Python dependencies
 NOTE: it is recommended to create and use a Python virtual environment for this project because it needs specific versions of its dependencies.
 Install required Python modules for this project:  
 `python3 -m pip install -r requirements.txt` / `python.exe -m pip install -r requirements.txt`  
 
-### 5. Configure system monitor
+### 4. Configure system monitor
 Plug your smart screen to your computer (install the drivers on Windows if necessary)  
 [Identify your smart screen model](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Hardware-revisions)  
 
@@ -37,7 +36,7 @@ Select your theme, display model, network interfaces... then click `Save setting
  
 You can also edit the `config.yaml` manually in the root directory.  
 
-### 6. Start the program
+### 5. Start the program
 * From the configuration wizard, once you have configured the program, click on `Save and run`
 * In a terminal, run `python3 main.py`, `python3.exe .\main.py`, `py -3 main.py` ... depending on your OS  
 
@@ -48,14 +47,14 @@ If program is not working, check the `log.log` file content, and the [Troublesho
 If you find some issues, please [search or report it here](https://github.com/mathoudebine/turing-smart-screen-python/issues)  
 While the program is running, a tray icon ![Icon](https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/icons/monitor-icon-17865/24.png) is created in your tray / status bar / notification area depending on your OS.
 
-### 7. Stop the program
+### 6. Stop the program
 To stop the program:
 * use the tray icon ![Icon](https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/icons/monitor-icon-17865/24.png) right-click on it and select "Exit"
 * from the terminal: enter Ctrl+C to stop the program
 
 Both ways will stop the program cleanly, by sending current frame to the screen before exit.
 
-### 8. Run system monitor at startup
+### 7. Run system monitor at startup
 This step depends on your OS. You can find online documentation by searching "[your OS] run program at startup".
 Here is the procedure for popular OS:
 
