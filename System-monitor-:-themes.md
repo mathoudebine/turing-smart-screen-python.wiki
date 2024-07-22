@@ -51,7 +51,7 @@ You can now edit your theme file following the next section:
 The mandatory `theme.yaml` file defines what to show on the screen and where to show it.  
 The file is structured in several entries.  
 Some theme files may not contain all entries if they do not use them.  
-For an exemple, see `theme_example.yaml` file that contains all metrics in it.  
+For an example, see `theme_example.yaml` file that contains all metrics in it.  
 
 ### `author` entry
 The `author` entry defines theme author name as a string:  
@@ -173,10 +173,11 @@ The `STATS` entry defines the computer HW sensors & metrics that are displayed o
     * upload/download speed (automatic unit : B/s, M/s...)
     * uploaded/downloaded data (automatic unit: B, M, G...)
 * DATE/TIME
+* UPTIME in seconds or as a formatted string e.g. "49 days, 16:47:16"
 * CUSTOM sensors from Python code - see below
 
 Some files may not have all metrics if the theme does not use it.
-For an exemple, see `theme_example.yaml` file that contains all metrics in it.
+For an example, see `theme_example.yaml` file that contains all metrics in it.
 
 #### Refresh rate
 
