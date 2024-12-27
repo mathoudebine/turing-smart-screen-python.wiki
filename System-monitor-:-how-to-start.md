@@ -55,6 +55,7 @@ To stop the program:
 Both ways will stop the program cleanly, by sending current frame to the screen before exit.
 
 ### 7. Run system monitor at startup
+After you successfully configured and started the System Monitor, you can run it at startup.
 This step depends on your OS. You can find online documentation by searching "[your OS] run program at startup".
 Here is the procedure for popular OS:
 
@@ -69,6 +70,7 @@ Because the system monitor needs to be run as administrator on Windows, the only
 * In the "Start in" field, enter the complete path to the folder of this project e.g. `C:\Users\You\Documents\turing-smart-screen-python\`
 * In the "Finish" tab, select "Open the properties dialog for this task..."
 * In the Task Properties dialog on the General tab, select "Run with highest privileges"
+* Change user to "Administrator" or the equivalent in your language
 
 You now have created the scheduled task that will start your project at logon.  
 Be sure to have configured the system monitor correctly in `config.yaml`.  
