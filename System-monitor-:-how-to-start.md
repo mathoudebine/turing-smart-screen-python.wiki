@@ -1,4 +1,20 @@
 Operating systems supported : macOS, Windows, Linux (incl. Raspberry Pi) and all OS that support Python3  
+
+## Windows: automatic installation (recommended)
+Click on this link: https://github.com/mathoudebine/turing-smart-screen-python/releases/latest
+
+At the bottom of the page, under **Assets** download the .exe installer:
+
+![image](https://github.com/user-attachments/assets/064d1988-70e3-4df6-973f-625e95daa836)
+
+Run the installer and follow the steps. After installation is successful, you will find the System Monitor program on your Start Menu:
+<img src="https://github.com/user-attachments/assets/d3e4940e-ccf1-4941-b470-752d06df8fee" width="40%" height="40%" />
+
+Plug your smart screen to your computer (install the drivers on Windows if necessary) then start the program.
+It is recommended to start it as Administrator for best results: right-click > Start as administrator
+
+## Linux, macOS, Windows (developer mode): manual installation
+
 Note: If you have a **Raspberry Pi 0/1/2/3** you may need to [follow this procedure to avoid your screen being too slow.](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting#raspberry-pi-zero--1--2--3-display-refresh-is-too-slow)
 
 If you encounter any issue following this procedure, check the [**Troubleshooting page**](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting). Most common issues are listed here.
@@ -23,20 +39,24 @@ NOTE: it is recommended to create and use a Python virtual environment for this 
 Install required Python modules for this project:  
 `python3 -m pip install -r requirements.txt` / `python.exe -m pip install -r requirements.txt`  
 
-### 4. Configure system monitor
+### 4. Start the configuration wizard
 Plug your smart screen to your computer (install the drivers on Windows if necessary)  
-[Identify your smart screen model](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Hardware-revisions)  
 
 Start the configuration wizard: run `python3 configure.py`, `python.exe .\configure.py`, `py -3 configure.py` ... depending on your OS  
+
 **Note:** on Windows, run the wizard **as administrator** for best results (i.e. in a terminal run as admin.). If you don't have admin rights on your machine, just run it and follow instructions in red from the GUI.
  
+## Configure System Monitor
+
+[Identify your smart screen model](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Hardware-revisions)  
+
 Select your theme, display model, network interfaces... then click `Save settings`  
 
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/config_wizard.png" height="400" /> 
  
-You can also edit the `config.yaml` manually in the root directory.  
+You can also edit the `config.yaml` manually in the main program directory.  
 
-### 5. Start the program
+## Start the System Monitor
 * From the configuration wizard, once you have configured the program, click on `Save and run`
 * In a terminal, run `python3 main.py`, `python3.exe .\main.py`, `py -3 main.py` ... depending on your OS  
 
@@ -47,19 +67,19 @@ If program is not working, check the `log.log` file content, and the [Troublesho
 If you find some issues, please [search or report it here](https://github.com/mathoudebine/turing-smart-screen-python/issues)  
 While the program is running, a tray icon ![Icon](https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/icons/monitor-icon-17865/24.png) is created in your tray / status bar / notification area depending on your OS.
 
-### 6. Stop the program
+## Stop the program
 To stop the program:
-* use the tray icon ![Icon](https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/icons/monitor-icon-17865/24.png) right-click on it and select "Exit"
+* use the tray icon ![Icon](https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/icons/monitor-icon-17865/24.png) right-click on it and select "Exit" or "Configure" to open the Configuration window again.
 * from the terminal: enter Ctrl+C to stop the program
 
 Both ways will stop the program cleanly, by sending current frame to the screen before exit.
 
-### 7. Run system monitor at startup
+## Run system monitor at startup
 After you successfully configured and started the System Monitor, you can run it at startup.
 This step depends on your OS. You can find online documentation by searching "[your OS] run program at startup".
 Here is the procedure for popular OS:
 
-#### a. Windows
+### a. Windows
 Because the system monitor needs to be run as administrator on Windows, the only way to start it at boot is by creating a Scheduled Task.
 * From your search bar, search and open "Task Scheduler"
 * From the scheduler, select "Create Basic Task" from the right panel.
@@ -81,7 +101,7 @@ The system monitor will run in background with `pythonw.exe`.
 If you have any trouble or the program does not start at boot, check the `log.log` file in the program folder and the [Troubleshooting page](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting).
 
 
-#### b. Linux OS with systemd (Ubuntu, Debian...)
+### b. Linux OS with systemd (Ubuntu, Debian...)
 A systemd configuration file is provided for this project in the `tools/` sub-folder.  
   
 First, copy/move the `turing-smart-screen` folder to `/opt/` (or to use another folder, update `tools/turing-smart-screen-python.service` with your new `WorkingDirectory=`)  
