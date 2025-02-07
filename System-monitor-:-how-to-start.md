@@ -13,7 +13,7 @@ Run the installer and follow the steps. After installation is successful, you wi
 Plug your smart screen to your computer (install the drivers on Windows if necessary) then start the program.
 It is recommended to start it as Administrator for best results: right-click > Start as administrator
 
-[#configure-system-monitor](Click here to learn how to configure the System Monitor)
+[Click here to learn how to configure the System Monitor](#configure-system-monitor)
 
 Note: to update to a newer version, follow the same procedure. You will be asked if you want to reinstall `Default themes` and `Default configuration`. If you made changes to the themes installed by default rather than creating a new theme, don't select the `Default themes` option or your changes will be lost.
 
