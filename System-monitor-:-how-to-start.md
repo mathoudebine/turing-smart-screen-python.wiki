@@ -103,7 +103,7 @@ Be sure to have configured the system monitor correctly in `config.yaml`.
 
 To test the task, on the left panel of the Task Scheduler select "Task Scheduler Library" then find your task in the list. Right-click on it and select "Run".  
 Use the Task Scheduler interface to start/stop the program from the task (right-click then "Run" / "End").  
-The system monitor will run in background with `pythonw.exe`.  
+The system monitor will run in background and display a tray icon when running.  
 If you have any trouble or the program does not start at boot, check the `log.log` file in the program folder and the [Troubleshooting page](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting).
 
 
