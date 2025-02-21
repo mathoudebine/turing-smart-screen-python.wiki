@@ -9,6 +9,8 @@ The vendor app allows creating themes to display your computer sensors on the sc
 Here are the supported smart screen models for this project:
 * **Turing Smart Screen 3.5"**
 * **Turing Smart Screen 5"**
+* **Turing Smart Screen 2.1" (round)**
+* **Turing Smart Screen 8.8"**
 * **XuanFang 3.5" (rev. B & flagship)**
 * **_"UsbPCMonitor"_ 3.5" & 5"**
 * **Kipye Qiye Smart Display 3.5"**
