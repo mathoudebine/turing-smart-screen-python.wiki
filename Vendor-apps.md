@@ -25,14 +25,14 @@ For the 5" version, the default software is `UsbMonitorL.exe`
 
 ### 8.8" version
 
-<img src="https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/084b13a6-4d1d-4439-a0e5-4e494729fd17" width="700"/>  
+<img src="https://github.com/user-attachments/assets/9a25ef30-cdb6-46a4-b453-a20847ceabc3" width="700"/>  
 
 For the 8.8" version, the default software is `UsbMonitorS.exe`  
 [Latest English version for 8.8" display - 88inchENG.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/88inchENG.rar)  
 
 ### 2.1" round version
 
-<img src="https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/084b13a6-4d1d-4439-a0e5-4e494729fd17" width="700"/>  
+<img src="https://github.com/user-attachments/assets/b48e2d6b-15a6-4dc7-86bc-04b9e5daee0f" width="700"/>  
 
 For the 2.1" round version, the default software is `UsbMonitorR.exe`  
 [Latest English version for 2.1" round display - 21inchENG.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/21inchENG.rar)  
