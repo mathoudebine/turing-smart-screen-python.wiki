@@ -20,7 +20,7 @@ This is the official smart screen made by Turing.
 It is sometimes incorrectly labeled as "revision A" by resellers.  
 There is 2 USB-C ports.  
 The mention "Turing Smart Screen" is visible in English and Chinese when there is no backplate.  
-It is originally provided with [[UsbMonitor.exe software|Vendor-apps#turing-smart-screen---vendor-app]] for Windows.  
+It is originally provided with [[UsbMonitor.exe software|Vendor-apps#35-version]] for Windows.  
 Serial ID: USB35INCHIPS / USB35INCHIPSV2
 
 ### Without backplate
@@ -38,7 +38,7 @@ This 5" model made by Turing is supported by this project
 There is a SD card slot, and 1 or 2 USB-C ports.  
 There may also be a MX-1.25 connector for motherboard USB connection.  
 Model is available in black or white casing.  
-It is originally provided with [[UsbMonitorL.exe software|Vendor-apps#turing-smart-screen---vendor-app]] for Windows.  
+It is originally provided with [[UsbMonitorL.exe software|Vendor-apps#5-version]] for Windows.  
 
 This model can do a lot more than the 3.5" display: video background, SD card storage...  
 For now, only basic functions are supported by this project, like for the 3.5" version.  
@@ -50,13 +50,13 @@ This 8.8" model made by Turing is supported by this project
 There is a SD card slot, and 1 or 2 USB-C ports.  
 There may also be a MX-1.25 connector for motherboard USB connection.  
 Model is available in black or white casing.  
-It is originally provided with [[UsbMonitorS.exe software|Vendor-apps#turing-smart-screen---vendor-app]] for Windows.  
+It is originally provided with [[UsbMonitorS.exe software|Vendor-apps#88-version]] for Windows.  
 
 ## Turing Smart Screen 2.1" (round)
 This 2.1" round model made by Turing is supported by this project
 It has only a pin connector for motherboard USB connection.  
 Model is available in black or white casing.  
-It is originally provided with [[UsbMonitorR.exe software|Vendor-apps#turing-smart-screen---vendor-app]] for Windows.  
+It is originally provided with [[UsbMonitorR.exe software|Vendor-apps#21-round-version]] for Windows.  
 
 ## XuanFang 3.5" (rev. B & flagship)
 This screen has no official name but is commonly named "XuanFang" smart screen.  
