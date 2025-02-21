@@ -52,11 +52,21 @@ There may also be a MX-1.25 connector for motherboard USB connection.
 Model is available in black or white casing.  
 It is originally provided with [[UsbMonitorS.exe software|Vendor-apps#88-version]] for Windows.  
 
+This model can do a lot more than the 3.5" display: video background, SD card storage...  
+For now, only basic functions are supported by this project, like for the 3.5" version.  
+
+![image](https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/refs/heads/main/res/docs/turing8inch.webp)
+
 ## Turing Smart Screen 2.1" (round)
 This 2.1" round model made by Turing is supported by this project
 It has only a pin connector for motherboard USB connection.  
 Model is available in black or white casing.  
 It is originally provided with [[UsbMonitorR.exe software|Vendor-apps#21-round-version]] for Windows.  
+
+This model can do a lot more than the 3.5" display: video background, SD card storage...  
+For now, only basic functions are supported by this project, like for the 3.5" version.  
+
+<img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/refs/heads/main/res/docs/turing2inch.webp" width="500"/></img>
 
 ## XuanFang 3.5" (rev. B & flagship)
 This screen has no official name but is commonly named "XuanFang" smart screen.  
