@@ -23,6 +23,20 @@ For the 3.5" version, this program is called `UsbMonitor.exe`
 For the 5" version, the default software is `UsbMonitorL.exe`  
 [Latest English version for 5" display - 5inchENG.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/5inchENG.rar)  
 
+### 8.8" version
+
+<img src="https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/084b13a6-4d1d-4439-a0e5-4e494729fd17" width="700"/>  
+
+For the 8.8" version, the default software is `UsbMonitorS.exe`  
+[Latest English version for 8.8" display - 88inchENG.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/88inchENG.rar)  
+
+### 2.1" round version
+
+<img src="https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/084b13a6-4d1d-4439-a0e5-4e494729fd17" width="700"/>  
+
+For the 2.1" round version, the default software is `UsbMonitorR.exe`  
+[Latest English version for 2.1" round display - 21inchENG.rar](https://lgb123-1253504678.cos.ap-beijing.myqcloud.com/21inchENG.rar)  
+
 ## Xuanfang screen (Version B & "flagship") - vendor app
 
 ![](https://ae01.alicdn.com/kf/S036521fda91b4f49876ebb261c8623d16.jpg)  
