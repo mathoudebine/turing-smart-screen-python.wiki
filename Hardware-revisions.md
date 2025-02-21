@@ -7,13 +7,13 @@ A [Windows-only software is provided](https://github.com/mathoudebine/turing-sma
 The vendor app allows creating themes to display your computer sensors on the screen, but does not offer a simple way to display custom pictures or text.  
 
 Here are the supported smart screen models for this project:
-* **Turing Smart Screen 3.5"**
-* **Turing Smart Screen 5"**
-* **Turing Smart Screen 2.1" (round)**
-* **Turing Smart Screen 8.8"**
-* **XuanFang 3.5" (rev. B & flagship)**
-* **_"UsbPCMonitor"_ 3.5" & 5"**
-* **Kipye Qiye Smart Display 3.5"**
+* [**Turing Smart Screen 3.5"**](#turing-smart-screen-35)
+* [**Turing Smart Screen 5"**](#turing-smart-screen-5)
+* [**Turing Smart Screen 8.8"**](#turing-smart-screen-88)
+* [**Turing Smart Screen 2.1" (round)**](#turing-smart-screen-21-round)
+* [**XuanFang 3.5" (rev. B & flagship)**](#xuanfang-35-rev-b--flagship)
+* [**_"UsbPCMonitor"_ 3.5" & 5"**](#usbpcmonitor-35--5)
+* [**Kipye Qiye Smart Display 3.5"**](#kipye-qiye-smart-display-35)
 
 ## Turing Smart Screen 3.5"
 This is the official smart screen made by Turing.  
