@@ -1,7 +1,5 @@
 # Welcome to the turing-smart-screen-python wiki!
 
-This wiki will host the documentation for this project that has been moved from the README.md
-
 First check if [[your smart screen is supported|Hardware-revisions]] by this project
 
 There are 2 possible uses of this project Python code:
