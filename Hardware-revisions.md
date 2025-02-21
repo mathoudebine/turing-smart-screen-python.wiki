@@ -34,7 +34,7 @@ Note: for this version you may need to disable `self.lcd.Reset()` in `def initia
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionASeparateMainboard.jpg" width="300"/></img>
 
 ## Turing Smart Screen 5"
-This 5" model made by Turing is also supported by this project (themes are different for 3.5" and 5" models)  
+This 5" model made by Turing is supported by this project
 There is a SD card slot, and 1 or 2 USB-C ports.  
 There may also be a MX-1.25 connector for motherboard USB connection.  
 Model is available in black or white casing.  
@@ -44,6 +44,19 @@ This model can do a lot more than the 3.5" display: video background, SD card st
 For now, only basic functions are supported by this project, like for the 3.5" version.  
 
 ![image](https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/5c1fbd4f-9bc8-491d-84b0-bf3ffa65b1b1)
+
+## Turing Smart Screen 8.8"
+This 8.8" model made by Turing is supported by this project
+There is a SD card slot, and 1 or 2 USB-C ports.  
+There may also be a MX-1.25 connector for motherboard USB connection.  
+Model is available in black or white casing.  
+It is originally provided with [[UsbMonitorS.exe software|Vendor-apps#turing-smart-screen---vendor-app]] for Windows.  
+
+## Turing Smart Screen 2.1" (round)
+This 2.1" round model made by Turing is supported by this project
+It has only a pin connector for motherboard USB connection.  
+Model is available in black or white casing.  
+It is originally provided with [[UsbMonitorR.exe software|Vendor-apps#turing-smart-screen---vendor-app]] for Windows.  
 
 ## XuanFang 3.5" (rev. B & flagship)
 This screen has no official name but is commonly named "XuanFang" smart screen.  
