@@ -5,7 +5,7 @@ Click on this link: [Latest System Monitor release](https://github.com/mathoudeb
 
 At the bottom of the page, under **Assets** download the .exe installer:
 
-![image](https://github.com/user-attachments/assets/064d1988-70e3-4df6-973f-625e95daa836)
+![image](https://github.com/user-attachments/assets/253ff114-f58e-4985-a0e5-5cf21f1320c5)
 
 Run the installer and follow the steps. After installation is successful, you will find the System Monitor program on your Start Menu:
 <img src="https://github.com/user-attachments/assets/d3e4940e-ccf1-4941-b470-752d06df8fee" width="40%" height="40%" />
