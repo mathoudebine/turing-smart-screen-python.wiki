@@ -7,6 +7,8 @@ At the bottom of the page, under **Assets** download the .exe installer:
 
 ![image](https://github.com/user-attachments/assets/253ff114-f58e-4985-a0e5-5cf21f1320c5)
 
+[Installer flagged by your anti-virus? Click here.](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting#windows-installer--portable-zip-are-flagged-by-my-anti-virus)
+
 Run the installer and follow the steps. After installation is successful, you will find the System Monitor program on your Start Menu:
 
 <img src="https://github.com/user-attachments/assets/d3e4940e-ccf1-4941-b470-752d06df8fee" width="60%" height="60%" />
