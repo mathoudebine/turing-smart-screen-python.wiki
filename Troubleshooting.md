@@ -1,4 +1,4 @@
-##  [All OS] System monitor does not start: smart screen stay blank
+## [All OS] System monitor does not start: smart screen stay blank
 
 Try to get error logs from the program: 
 * if you run the program from a command-line, errors from the Python interpreter will be printed in the same window
@@ -6,7 +6,7 @@ Try to get error logs from the program:
 
 When you have located your error from the logs, search it on this page or in the [existing issues](https://github.com/mathoudebine/turing-smart-screen-python/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 
-##  [All OS] My CPU/GPU/other hardware is not displayed / some data are missing
+## [All OS] My CPU/GPU/other hardware is not displayed / some data are missing
 
 Computer hardware support for system monitor depends on the HW manufacturer and the OS.  
 Check [this compatibility page](https://github.com/mathoudebine/turing-smart-screen-python/wiki/System-monitor-%3A-hardware-support) to see if your hardware should be supported or not.  
@@ -14,7 +14,7 @@ Check [this compatibility page](https://github.com/mathoudebine/turing-smart-scr
 **For Windows users**: please run the program as Administrator to use `LibreHardwareMonitor` integration to get sensors data.
 If some data are still missing, run `turing-smart-screen-python/external/LibreHardwareMonitor/test_librehardwaremonitor.py` and copy the output to a [new GitHub issue](https://github.com/mathoudebine/turing-smart-screen-python/issues/new/choose).
 
-##  [Linux] Cannot open serial port: permission error
+## [Linux] Cannot open serial port: permission error
 - **Symptoms**: When running the program the following error appears:  
 `[Errno 13] Permission denied: '/dev/ttyACM0'`  
 - **Cause**: your user does not have permanent access to TTY devices created by your system  
@@ -125,3 +125,32 @@ Started Turing Smart Screen.
 > * Computer\HKEY_LOCAL_MACHINE\SYSTEM\ControlSet001\Services\inpoutx64
 > * Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\inpoutx64
 If it still does not work after a reboot, then you need to select "Python libraries" as "Hardware monitoring" instead of "LibreHardwareMonitor", but it has less hardware sensors.
+
+## [Windows] Installer / portable zip are flagged by my anti-virus
+
+Some users reported that the Windows packages published for releases are flagged by their anti-virus solution like Avast or NOD32.
+
+![image](https://github.com/user-attachments/assets/cf806a04-3886-4baa-aae1-99fa4979fd39)
+
+### Why are these packages detected as malicious?
+Anti-virus software now use [heuristic filters](https://en.wikipedia.org/wiki/Heuristic_analysis) to try to detect new threats that have not yet been identified.
+Windows packages can trigger the anti-virus heuristic filters for the following reasons:
+- **Python code packaged as an executable:** could disguise some malicious code as a legitimate program
+- **DLL loading as administrator:** could load external malicious code, or infect critical system components
+
+Of course it is not possible to know precisely why these packages are flagged by anti-virus software. The heuristic filters are kept secret to prevent them from being bypassed by harmful programs.
+
+### Can I trust this program?
+This project is open-source, you can review the code from the main page using Github browser: https://github.com/mathoudebine/turing-smart-screen-python
+No security concerns have been reported so far despite the daily activity.
+
+The Windows packages for releases are generated using Github Actions platform on cloud containers from Github. No manual intervention is made, and the files never leave the secured container environment.
+
+The Github actions to generate the packages are available here: https://github.com/mathoudebine/turing-smart-screen-python/blob/main/.github/workflows/generate-windows-packages.yml and https://github.com/mathoudebine/turing-smart-screen-python/blob/main/.github/workflows/generate-windows-packages-debug.yml
+
+### I still don't want to take any risks
+If you still don't trust Windows packages for releases, just download the source code instead:
+
+![image](https://github.com/user-attachments/assets/fd27fcd3-1bcd-4b6b-8cd4-51c97477cd3c)
+
+Then follow [the manual installation procedure](https://github.com/mathoudebine/turing-smart-screen-python/wiki/System-monitor-%3A-how-to-start#linux-macos-windows-developer-mode-manual-installation). You will need to install Python manually and run some commands from a terminal.
