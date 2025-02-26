@@ -148,6 +148,8 @@ The Windows packages for releases are generated using Github Actions platform on
 
 The Github actions to generate the packages are available here: https://github.com/mathoudebine/turing-smart-screen-python/blob/main/.github/workflows/generate-windows-packages.yml and https://github.com/mathoudebine/turing-smart-screen-python/blob/main/.github/workflows/generate-windows-packages-debug.yml
 
+Based on this, it is up to you to decide if you trust this project, and add an exception for the installer in your anti-virus settings.
+
 ### I still don't want to take any risks
 If you still don't trust Windows packages for releases, just download the source code instead:
 
