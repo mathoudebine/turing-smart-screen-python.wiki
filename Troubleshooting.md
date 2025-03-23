@@ -90,8 +90,8 @@ python3 -m pip install pyamdgpuinfo
 - **Symptoms**: after the value has been refreshed, if the size of the displayed string has changed, part of the previous value is still displayed
 - **Cause**: for System Monitor custom sensors or when using this project in your own code, when displaying a new value, the old one is not erased before. If your new value is shorter in size than the previous one, then it will not completely erase it.
 - **Fix**: There are several ways to fix this issue:
-* use a monospaced font: this should work for all the default sensors, but you may stil see ghosting on date/time or customs sensors
-* define a fixed `WIDTH` in the theme for the sensor. The `WIDTH` in pixels must be enough to cover the maximum number of characters for the sensor e.g. for CPU percentage the WIDTH must be enough for 4 characters: `100%`. When in doubt, the bigger the width the better (but be careful not to cover other sensors). This fix works for all the sensors and all the fonts but needs more work. With a fixed width, you can also play with anchors to control the position of your text e.g. `ANCHOR: mm` text is centered horizontally & vertically in the middle of the field.
+** use a monospaced font: this should work for all the default sensors, but you may stil see ghosting on date/time or customs sensors
+** define a fixed `WIDTH` in the theme for the sensor. The `WIDTH` in pixels must be enough to cover the maximum number of characters for the sensor e.g. for CPU percentage the WIDTH must be enough for 4 characters: `100%`. When in doubt, the bigger the width the better (but be careful not to cover other sensors). This fix works for all the sensors and all the fonts but needs more work. With a fixed width, you can also play with anchors to control the position of your text e.g. `ANCHOR: mm` text is centered horizontally & vertically in the middle of the field.
 ![image](https://github.com/user-attachments/assets/d1b2cd42-8955-4cc9-8ec4-c50317075c25)
 
 ## [Linux] OSError: [Errno 30] Read-only file system
