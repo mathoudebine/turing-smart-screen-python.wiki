@@ -57,6 +57,7 @@ If the program starts in Chinese language, here is how to change the language:
 The program is called `UsbPCMonitor.exe` or `UsbPCDisplay.exe`    
 Latest version 2.2.5 can be downloaded here:  
 https://www.adrive.com/public/KuffE2/USBPCMonitorENG_2_2_5.zip  
+[Mirror in case link above is dead - click on "Download" button from the top bar](https://www.dropbox.com/scl/fi/ic7jj1x256dbvxgcixihq/USBPCMonitorENG_2_2_5.zip?rlkey=ywgcgh4sd731uhfqtdc4mo3sw&st=aklbq91e&dl=0)  
 
 Older version 2.1.4 can be downloaded here:  
 https://www.adrive.com/public/rpZfpm/0128200%20USBPCMonitorENG_2_1_4.rar  
