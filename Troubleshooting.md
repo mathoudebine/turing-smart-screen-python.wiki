@@ -52,7 +52,7 @@ If this does not solve the issue, find the path of your `python.exe` / `pythonw.
 - **Cause**: Python has been installed from official website, not from Microsoft Store
 - **Fix**: Use `py.exe` instead, or disable `python.exe` & `python3.exe` App Execution Aliases : [Windows 10](https://www.trishtech.com/2021/08/fix-python-command-launches-microsoft-store-in-windows-10/) or [Windows 11](https://www.elevenforum.com/t/turn-on-or-off-app-execution-aliases-in-windows-11.2681/)
 
-## [Linux / MacOS] "No supported GPU found" with an AMD GPU and Python > 3.11
+## [Linux] "No supported GPU found" with an AMD GPU and Python > 3.11
 - **Symptoms**: System monitor displays "No supported GPU found" with an AMD GPU, and no GPU stats are displayed on the screen
 - **Cause**: For Python > 3.11, the `pyamdgpuinfo` library isn't available as pre-built Wheel package in Pip repositories.
 - **Fix**: Install some packages manually from your OS package manager: you need `python3-dev`/`python3-devel` and `libdrm-dev`/`libdrm-devel`, then install `Cython` and `pyamdgpuinfo` manually with Pip:
