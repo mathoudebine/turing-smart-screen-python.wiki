@@ -44,7 +44,7 @@ For the 2.1" round version, the default software is `UsbMonitorR.exe`
 This program is called `ExtendScreen.exe`  
 [Latest version - english and chinese - XFZX.zip](http://xf.allinking.com/XFZX/XFZX.zip)  
 Check this link regularly for new versions  
-[Mirror in case link above is dead - XFZX.zip](https://www.dropbox.com/scl/fi/nchqobipfiwpuz67dkkqs/XFZX.zip?rlkey=ai0yjo8p1i9dhgg3795htry1h&st=m7h679oz&dl=0)  
+[Mirror in case link above is dead - click on "Download" button from the top bar](https://www.dropbox.com/scl/fi/nchqobipfiwpuz67dkkqs/XFZX.zip?rlkey=ai0yjo8p1i9dhgg3795htry1h&st=m7h679oz&dl=0)  
 
 If the program starts in Chinese language, here is how to change the language:
 <img src="https://ae01.alicdn.com/kf/S0a28b01ce8184764bb6831026b0bee6dd.jpg" width="400"/>   
