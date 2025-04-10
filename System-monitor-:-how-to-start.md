@@ -109,6 +109,7 @@ Use the Task Scheduler interface to start/stop the program from the task (right-
 The system monitor will run in background and display a tray icon when running.  
 If you have any trouble or the program does not start at boot, check the `log.log` file in the program folder and the [Troubleshooting page](https://github.com/mathoudebine/turing-smart-screen-python/wiki/Troubleshooting).
 
+Check also: [how to run when the display is plugged](https://github.com/mathoudebine/turing-smart-screen-python/discussions/734)
 
 ### b. Linux OS with systemd (Ubuntu, Debian...)
 A systemd configuration file is provided for this project in the `tools/` sub-folder.  
