@@ -159,3 +159,13 @@ If you still don't trust Windows packages for releases, just download the source
 ![image](https://github.com/user-attachments/assets/fd27fcd3-1bcd-4b6b-8cd4-51c97477cd3c)
 
 Then follow [the manual installation procedure](https://github.com/mathoudebine/turing-smart-screen-python/wiki/System-monitor-%3A-how-to-start#linux-macos-windows-developer-mode-manual-installation). You will need to install Python manually and run some commands from a terminal.
+
+## [All platforms] Error 401 fetching OpenWeatherMap API
+
+- **Symptoms**: in logs the following error is displayed: `Error 401 fetching OpenWeatherMap API:` and on the display the weather forecast is replaced by "Please note that using One Call 3.0..."
+<img width="50%" height="50%" src="https://github.com/user-attachments/assets/c355f9f8-94f9-4062-ae05-83423ffb4608" />
+
+- **Cause**: the API key you provided for OpenWeatherMap weather forecasts is not subscribed to the "One Call 3.0 API". API keys for the old 2.5 API are not supported by this program because [OpenWeatherMap has deprecated the old 2.5 API](https://openweathermap.org/api/one-call-api)
+- **Fix**: subscribe to the OpenWeatherMap One Call 3.0 API. You will need to enter a payment method. As explained in the Configuration window:
+  > To display weather forecast on themes that support it, you need an OpenWeatherMap "One Call API 3.0" key.
+  > You will get 1,000 API calls per day for free. This program is configured to stay under this threshold (~300 calls/day).
