@@ -30,7 +30,7 @@ Serial ID: USB35INCHIPS / USB35INCHIPSV2
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionAWithBackplate.jpg" width="700"/></img>
 
 ### With separate mainboard
-Note: for this version you may need to disable `self.lcd.Reset()` in `def initialize_display(self):` from `library/display.py`  
+Note: for this version you may need to set `RESET_ON_STARTUP: false` in `config.yaml`  
 <img src="https://raw.githubusercontent.com/mathoudebine/turing-smart-screen-python/main/res/docs/VersionASeparateMainboard.jpg" width="300"/></img>
 
 ## Turing Smart Screen 5"
