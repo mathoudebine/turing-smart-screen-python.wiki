@@ -14,6 +14,31 @@ Check [this compatibility page](https://github.com/mathoudebine/turing-smart-scr
 **For Windows users**: please run the program as Administrator to use `LibreHardwareMonitor` integration to get sensors data.
 If some data are still missing, run `turing-smart-screen-python/external/LibreHardwareMonitor/test_librehardwaremonitor.py` and copy the output to a [new GitHub issue](https://github.com/mathoudebine/turing-smart-screen-python/issues/new/choose).
 
+**For missing GPU data:** a common mistake in `theme.yaml` files is to have a refresh `INTERVAL` for all GPU sensors like that:
+```yaml
+# Wrong example:
+  GPU:
+    PERCENTAGE:
+      INTERVAL: 5
+[...]
+    TEMPERATURE:
+      INTERVAL: 5
+[...]
+```
+This is a mistake: unlike CPU sensors, the `INTERVAL` for GPU sensors is common to all sensors.
+This error is found a lot on community themes, because older versions of System Monitor were more permissive.
+
+Fix the `theme.yaml` file like this:
+```yaml
+# Correct example:
+  GPU:
+    INTERVAL: 5
+    PERCENTAGE:
+[...]
+    TEMPERATURE:
+[...]
+```
+
 ## [Linux] Cannot open serial port: permission error
 - **Symptoms**: When running the program the following error appears:  
 `[Errno 13] Permission denied: '/dev/ttyACM0'`  
