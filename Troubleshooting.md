@@ -113,10 +113,12 @@ python3 -m pip install pyamdgpuinfo
 <img src="https://github.com/mathoudebine/turing-smart-screen-python/assets/38615348/212f8510-df08-4303-b397-5a8eea4094c3" width="50%" height="50%"/>
   
 - **Symptoms**: after the value has been refreshed, if the size of the displayed string has changed, part of the previous value is still displayed
-- **Cause**: for System Monitor custom sensors or when using this project in your own code, when displaying a new value, the old one is not erased before. If your new value is shorter in size than the previous one, then it will not completely erase it.
+- **Cause**: for System Monitor older releases or when using this project in your own code, when displaying a new value, the old one is not erased before. If your new value is shorter in size than the previous one, then it will not completely erase it.
 - **Fix**: There are several ways to fix this issue:
+  * **update to the latest System Monitor release where this bug has been fixed by [#1070](https://github.com/mathoudebine/turing-smart-screen-python/pull/1070)**
   * use a monospaced font: this should work for all the default sensors, but you may stil see ghosting on date/time or customs sensors
   * define a fixed `WIDTH` in the theme for the sensor. The `WIDTH` in pixels must be enough to cover the maximum number of characters for the sensor e.g. for CPU percentage the WIDTH must be enough for 4 characters: `100%`. When in doubt, the bigger the width the better (but be careful not to cover other sensors). This fix works for all the sensors and all the fonts but needs more work. With a fixed width, you can also play with anchors to control the position of your text e.g. `ANCHOR: mm` text is centered horizontally & vertically in the middle of the field.
+
 ![image](https://github.com/user-attachments/assets/d1b2cd42-8955-4cc9-8ec4-c50317075c25)
 
 ## [Linux] OSError: [Errno 30] Read-only file system
